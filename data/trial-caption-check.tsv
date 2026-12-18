@@ -1,0 +1,24 @@
+index	range	headings	candidates	sha256	url
+Justia	Supreme Court 1953	177	Richards v. Richards	614e7855346cda65fbcd073292f93214c5b72450dfd2f62ead848c80c4312044	https://law.justia.com/cases/georgia/supreme-court/1953/
+Justia	Court of Appeals 1953	264		bc100810de92b853eb1d29f4f3114165b5387e9045814c73aa9fd25e37bbfbcd	https://law.justia.com/cases/georgia/court-of-appeals/1953/
+Justia	Supreme Court 1952	194		b049cd29aa5ad2fa212cd33f4c483cce260fd7a21beb4ba3f6c8c7921a9d5d1b	https://law.justia.com/cases/georgia/supreme-court/1952/
+Justia	Supreme Court 1954	194		b789826a7318f8f33dbd2d5374e4fed8cf8feb13a6ddbc52c6ad0dfd5c63f69d	https://law.justia.com/cases/georgia/supreme-court/1954/
+Justia	Court of Appeals 1952	254	Richards v. Richards	455d2f50bec0a034278d01f4da79744f4e785d678853d834851695fa28ce2c0f	https://law.justia.com/cases/georgia/court-of-appeals/1952/
+Justia	Court of Appeals 1954	265		bb6ad01e41bdf21dca63ec7a4e806c95d1d96531667f9870133567fb6be09986	https://law.justia.com/cases/georgia/court-of-appeals/1954/
+Justia	Supreme Court 1955	186		c80ed2640249b9f0572a3d57d1cd0cfaf582b491426064c530ce69470ed285ba	https://law.justia.com/cases/georgia/supreme-court/1955/
+Justia	Court of Appeals 1955	262		135616665f708735bbbf412d10ccb05b8e1e72b0b0636ae11070daff2d6ef0ad	https://law.justia.com/cases/georgia/court-of-appeals/1955/
+CAP	ga-207	235	Verner v. DeKalb County, Georgia	907b56374db184b3daf3aae550ac1092234b139e39d1c4667048ef6d43c8f5c2	https://static.case.law/ga/207/CasesMetadata.json
+CAP	ga-208	283		8c6a993189415451135276466c40f3bb43f0c72f478d1cc175f010eaa6a6324d	https://static.case.law/ga/208/CasesMetadata.json
+CAP	ga-209	338		87db626d8af531875b230b29d1d43cd07be97abb4fc94f5d4943fde2bdd9cf34	https://static.case.law/ga/209/CasesMetadata.json
+CAP	ga-210	275		2c2e09d062c986eafe86dd1ed8902beb934effbc34ce9bdcf3848cfccc790af2	https://static.case.law/ga/210/CasesMetadata.json
+CAP	ga-211	329		fae1a8af97ac67277da2d6451435d0dafe64019a1f130a3e5fb66abac7bb83c3	https://static.case.law/ga/211/CasesMetadata.json
+CAP	ga-212	330	Overby v. Verner	5960fd6935b1af2a0c108620e4d2847060bebc13d32f74c42a9714b55c3ffa4b	https://static.case.law/ga/212/CasesMetadata.json
+CAP	ga-app-84	199		6ee9cc57492a87d67762dae7f5721af472a4e1f8a9678f529ae36047cfcc4755	https://static.case.law/ga-app/84/CasesMetadata.json
+CAP	ga-app-85	201	RICHARDS v. RICHARDS	022cc3641168fb45143d5af603b857a60a9e7ad6da64babced18076ab336d879	https://static.case.law/ga-app/85/CasesMetadata.json
+CAP	ga-app-86	239	Densmore v. Brown et al., Trustees, etc.	6e1f9eae85aabff48944a21c657ea5f231a3da3aaaab7afa77c2c01dfbc1ecbe	https://static.case.law/ga-app/86/CasesMetadata.json
+CAP	ga-app-87	226		3d26dc51862e895e6a195369eef2c41f816f11e4ff140661072038c881c8a527	https://static.case.law/ga-app/87/CasesMetadata.json
+CAP	ga-app-88	248		32f011f92ad979f01a4096ab8e6300859c2766da96622e07487057a26801a1c6	https://static.case.law/ga-app/88/CasesMetadata.json
+CAP	ga-app-89	225	RICHARDS v. DYE	255b5a043da17fa9d6891e68c5d9d8ea28e4f28941013df1dacef2a2584c2e04	https://static.case.law/ga-app/89/CasesMetadata.json
+CAP	ga-app-90	233		d1169b1a5af5a4aaeb5c3cfa0326f18160d4280e0fe2cb45668cf2f96cd27472	https://static.case.law/ga-app/90/CasesMetadata.json
+CAP	ga-app-91	238		93b39682849cefa677a57bc3d44c2f5c4fe924d02d76c4b8b566fdb9269da430	https://static.case.law/ga-app/91/CasesMetadata.json
+CAP	ga-app-92	235		15ff53e949d13c90c1b110e6828024128fbe6b843ab16571249922346d8fa0a7	https://static.case.law/ga-app/92/CasesMetadata.json

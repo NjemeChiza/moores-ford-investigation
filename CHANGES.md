@@ -1,0 +1,39 @@
+# Research history
+
+**18 December 2026 · The January trial · Active investigation**
+
+* B86–88 and L2102–2135 check family names in a later memorandum and locate the January 1953 trial, its reported jury result and conflicting sentence figures. The [trial guide](TRIAL.md) explains which facts the discovery establishes and what remains unverified.
+* The September civil filing and separate club proceeding produce new search terms. P764–765 and X707–743 include the dated sources. The [newspaper](data/trial-newspapers.tsv) and [caption](data/trial-caption-check.tsv) manifests record the coverage of the text searches.
+* [Five records inquiries](FULTON.md) were drafted. None was sent. No finding establishes participation in the four murders.
+
+**18 December 2026 · Witnesses, journeys and later recollections · Active investigation**
+
+* B68–85, L1908–2101 and J1154–1282 cover travel, timing, the unidentified witness, photographs and the recorded interview. [Vehicle checks](VEHICLES.md), [witness evidence](WITNESSES.md) and [media inventory](MEDIA.md) give the pages checked and what would change each result. Search [the reuse table](data/checks.tsv) before repeating a study.
+* Two same-day transactions support a Monroe trip. The missing time is testable in a specific courthouse register. The employee’s later tavern account changes who returned. A route previously treated as a timed whole joins drives starting at different places. See B69–71.
+* A plan to move and a concern about speaking recur in more than one account. The unnamed person remains unidentified. The photograph count and the sequence of the December interviews also remain open. See B77–83.
+* [Photo comparison](photo_check.py) tests three matches between published and filed images. Reuse of the same photograph adds no independent sighting. See B82 before assigning a date to a car in the background.
+* A family clue in the 1998 video has independent support. It helps establish whom the speaker meant. No independent sighting of that driver follows. Both 1940 and 1941 Fords remain possible under a provisional plate-letter comparison. See B84–85.
+* **Citation display.** We corrected 323 labels that picked up adjacent text during PDF extraction. The links keep their original destinations.
+* **Correction to our transcription.** S501 previously showed Robert A. Palmer for a storekeeper on the 1950 schedule, Walton 147-24, image 22, line 15. The image reads Robert K., as S55 already recorded. S55 and S501 cite the same line. A separate older Robert A. is in S596. The corresponding initial in B37, page 28, has been corrected.
+
+**18 December 2026 · Physical evidence and laboratory records · Active investigation**
+
+* B55–67, L1787–1907, J1078–1153 and X656–664 add item-level findings, firearm histories, later file references and checks on timing. [Read the audit](PHYSICAL.md) and [unsent records inquiries](RECORDS.md).
+* F001–221 trace 221 observations across 414 source pages. [The position index](data/specimens.tsv) preserves two sets of labels. [37 research groups](data/laboratory.tsv) identify required receipts, comparisons and replies. K and F entries now appear in the offline casebook, page index and default search. The tables and notes overlap.
+* **Correction to an account in the original record.** The January 1947 public description “Luger” is weaker than the duplicated serial for a Mauser. No recovered murder weapon or user is established. See F150–156.
+* Later review of reports concerning the bottles favors a Saturday visit in the account by Homer and leaves the original timing and source of the bottles open. See L1631, J960 and B65. Further work on the .22 rifle adds the December summary at E30:257 to F028.
+* The directory now lists both National Archives file units and individual objects. All 59 downloads again matched archive checksum headers. See [manifest notes](METHOD.md) on apparent size differences.
+
+**18 December 2026 · First prepared public edition · Active investigation**
+
+* This snapshot includes studies B01–54, findings L001–1786, movements J001–1077, recording intervals V01–62 and the linked references. See [the data dictionary](METHOD.md).
+* The interview date was checked against speech, the image and the transcript. It is December 17, 1998. A prior reading of a spoken afternoon time at the beginning was removed. See V01.
+* A [release table](RELEASE.md) traces 94 contacts and reports, including denials, one withdrawn allegation and explicit limits on onward communication. L1776–1786 include an additional source for general bond talk and the distinction between the county line and a particular crossing.
+* B54 tests the alleged delay before the first local report, follows the same wording from letter to newspaper and checks whether road witnesses could be describing the same police trip.
+* B53 adds a [reproducible route test](ROUTES.md) and recovers the conflicting 1:30 estimate for the journey into town. Reports of a second approach with the passengers are traced to one observer who denied it.
+* Travel tests now distinguish a road’s existence from use of that road. The separate starts in the driving tests, the timing of a reversal and the cyclist’s direction constrain the comparison. See B06, B35 and B36.
+* A later interview moves a particular Hester visit to Friday. A teacher’s answer was recovered under Browning. A second look at the Rocky Branch digit favors 26. See B15, B24 and B25.
+* The three manuscript inquest copies were checked against the 1946 record of four findings. The later copy for Mae is still sought. See B46.
+* The jail calendar now dates when the insurance witness heard the keys story. The earlier interview was more specific than the later summaries. Read L922 alongside B51.
+* The ice plant comparison distinguishes a conversation from the separate weapon reports. The release study adds West’s account of custody and the bond amount, the provenance of the missing-paper allegation and the changing identification of a listener. See B50–52.
+* During conversion to text, mathematical operators and direction signs missing from the searchable layer were restored from the study layouts. The public edition omits the large illustrated packets and provides links for checking the underlying sources.

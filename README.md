@@ -1,0 +1,54 @@
+# Moore’s Ford, Georgia · July 25, 1946
+
+**Active independent historical investigation** · Research snapshot of 18 December 2026 · **Unsolved**
+
+George W. Dorsey, Mae Murray Dorsey, Dorothy Dorsey Malcom and Roger Malcom were murdered by a white mob near the Apalachee River between Walton and Oconee counties. George and Dorothy were siblings. Their families had spent days seeking Roger’s release from the Walton County jail. No one was prosecuted for the four murders.
+
+**The central question is how the people at the crossing knew where and when to intercept the car.** A possible Thursday bond was discussed before Thursday. Several people could expect the driver to return around five. Neither fact supplies the road, an exact departure or a recipient among the attackers. No verified message connecting those steps has been found here. A meeting at the ice plant has substantial support. What was said remains unknown.
+
+**A laboratory report links two victims through one revolver.** A separate comparison concerns cartridge cases in the river, and an arrest report corrects a widely repeated gun description. [Read the evidence and the limits](PHYSICAL.md). The user of the murder weapon remains unidentified.
+
+This is a public research record with AI-assisted analysis. It is separate from the government investigation. A name can denote a witness, victim, relative, official or person investigated. Treat each allegation as a claim by its stated source. Nothing in this edition establishes who committed or organized the murders.
+
+**New documentary finding.** The [January 1953 trial](TRIAL.md) mentioned in a later FBI review took place. Contemporary reporting helps correct the record search. Whether the defendant made the predicted disclosure about Moore’s Ford is still unknown.
+
+## Start with one question
+
+| If you want to… | Start here |
+| --- | --- |
+| Understand the case and what changed | [Detailed findings and chronology](FINDINGS.md) |
+| Avoid repeating completed work | [Results and reasons to reopen each study](CHECKS.md) · [short table](data/checks.tsv) |
+| Check the 1953 allegation and court search | [The January trial](TRIAL.md) · [Five unsent inquiries](FULTON.md) |
+| Choose a genuinely open inquiry | [Current leads, contrary evidence and priorities](OPEN.md) |
+| Look up a name, date or vehicle | [Download Casebook.html](Casebook.html) using GitHub’s **Download raw file** button and open it locally |
+| Check a primary source | [Source directory](SOURCES.md) · [page index](data/pages.tsv) · [topic index](data/topics.tsv) |
+| Trace a physical item or reported comparison | [Evidence and gaps](PHYSICAL.md) · [specimen positions](data/specimens.tsv) · [laboratory inquiries](data/laboratory.tsv) |
+| Locate a record that could settle an open question | [Draft records requests](RECORDS.md) |
+| Trace who heard about the release | [Access, onward contacts and limits](RELEASE.md) · [filterable table](data/release.tsv) |
+| Audit photographs and recordings | [Sources, gaps and comparison test](MEDIA.md) |
+| Compare the warnings and evidence of pressure | [Witness accounts and how to verify them](WITNESSES.md) |
+| Test a trip against independent records | [Journeys, times and gaps](VEHICLES.md) |
+| Check the 36-minute estimate | [Historical driving test](DRIVE.md) · [interactive file](Drive.html) · [calculation](drive_check.py) |
+| Recompute the alternative drives | [Two routes, inputs and limits](ROUTES.md) · [Python calculation](route_check.py) |
+| Run a small, repeatable search | [Method and data dictionary](METHOD.md) · [search tool](search.py) |
+| Check updates or report an error | [Research history](CHANGES.md) · [contribution guide](CONTRIBUTING.md) |
+
+### A small example
+
+The August 25 newspaper story about a missing bond repeats a Civil Rights Congress letter. A circuit judge’s description of who normally kept that paper changes the significance of the claim. To examine just those records after downloading this repository, run the following with Python 3.
+
+```sh
+python3 search.py --checks bond
+python3 search.py --id L1730 --id L1736 --id P759 --links
+python3 search.py --page E12:39 --format titles
+python3 search.py --specimen Q18
+python3 search.py --id F155 --links
+```
+
+Use quotes around phrases. Default output is limited to five entries. The casebook works offline except when a reader chooses an external link. The data files contain the same research notes in smaller parts. Loading both copies adds no evidence.
+
+## Coverage
+
+The [Review Board’s case inventory](<https://www.coldcaserecords.gov/content/cases/1946-07-25-moores-ford-bridge-lynching/>) is a partial release. We checked 58 PDFs containing 9,907 pages and a separate recording. The searchable material in this edition includes 2,135 finding notes, 1,286 movement entries, 76 indexed vehicle entries, 221 physical evidence entries, 94 release records, 62 recording intervals and text from 88 studies. These overlap. Vehicle entries include duplicates. Many movements are reported or disputed. Searches cannot recover withheld records.
+
+This repository contains analysis and source links. It omits the large illustrated packets, third-party scan collections, original media, private correspondence and working files. Source archives may contain racist language, distressing descriptions, personal information and images. Please use the citations with care. Do not publish private contact details or approach families based on these notes.

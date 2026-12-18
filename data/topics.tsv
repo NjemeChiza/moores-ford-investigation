@@ -1,0 +1,561 @@
+topic	file	rows	ids
+1957 check	findings.jsonl	1	L1480
+1958 check	findings.jsonl	1	L1481
+1982 letters	findings.jsonl	7	L1619–L1625
+1982 letters	movements.jsonl	5	J952–J956
+9 mm bullets	physical.jsonl	5	F014–F015, F046–F048
+9 mm canvass	findings.jsonl	1	L1854
+9 mm cases	physical.jsonl	4	F022–F023, F049–F050
+9 mm custody	physical.jsonl	5	F132–F133, F135–F137
+9 mm evidence	physical.jsonl	1	F051
+9 mm leads	physical.jsonl	8	F142–F149
+9 mm tests	physical.jsonl	5	F129–F131, F134, F138
+9 mm tests	findings.jsonl	3	L1846–L1847, L1852
+Adams and Jackson	findings.jsonl	5	L1506–L1508, L1516–L1517
+Adams family	findings.jsonl	8	L279, L292–L298
+Adams interview	findings.jsonl	6	L286–L291
+Adcock homes	movements.jsonl	7	J1108–J1114
+Adjoining farms	movements.jsonl	13	J420–J430, J434–J435
+After dark	findings.jsonl	1	L027
+Afterward	release.jsonl	8	K083–K088, K090, K094
+Apalachee	movements.jsonl	2	J587–J588
+Archive checks	findings.jsonl	1	L1477
+Arnold road	findings.jsonl	35	L708–L742
+Arnold road	movements.jsonl	22	J263–J284
+Athens	movements.jsonl	9	J251–J259
+Athens highway	movements.jsonl	1	J878
+Athens party	findings.jsonl	7	L694–L700
+Athens pawn	movements.jsonl	1	J1139
+Athens returns	findings.jsonl	5	L2021–L2025
+Athens returns	movements.jsonl	3	J1241–J1243
+Atkinson families	findings.jsonl	3	L589–L591
+Atkinson families	movements.jsonl	1	J191
+Atlanta pawn	movements.jsonl	1	J1138
+Atlanta station	movements.jsonl	6	J1115–J1119, J1122
+Aycock clerk	findings.jsonl	14	L1165–L1170, L1186–L1192, L1198
+Aycock household	movements.jsonl	1	J1123
+Aycock ride	findings.jsonl	2	L1023–L1024
+Aycock ride	movements.jsonl	5	J614–J618
+Aycock store	findings.jsonl	2	L1004–L1005
+Aycock transfer	physical.jsonl	3	F139–F141
+Aycock transfer	findings.jsonl	1	L1853
+Aycock yard	movements.jsonl	5	J097–J098, J101–J103
+Bail	movements.jsonl	6	J495–J500
+Bank visit	findings.jsonl	1	L869
+Bank visit	movements.jsonl	1	J463
+Before Harrison	findings.jsonl	2	L936–L937
+Before July 25	release.jsonl	18	K001–K016, K089, K091
+Before the bond	findings.jsonl	10	L1715–L1724
+Bethabara	findings.jsonl	1	L1020
+Bishop road	movements.jsonl	1	J659
+Board trip	findings.jsonl	6	L1171–L1172, L1193–L1196
+Board trip	movements.jsonl	6	J696–J699, J715–J716
+Bond amount	findings.jsonl	10	L911–L920
+Bottles	findings.jsonl	3	L1881–L1883
+Bridge	movements.jsonl	7	J761–J767
+Bridge accounts	findings.jsonl	8	L1226–L1229, L1232–L1235
+Bridge cases	physical.jsonl	6	F025–F030
+Bridge geometry	findings.jsonl	6	L1236–L1241
+Briscoe’s	findings.jsonl	5	L769–L773
+Briscoe’s, church	movements.jsonl	8	J319–J323, J337–J339
+Briscoe’s, lunch	movements.jsonl	2	J324–J325
+Briscoe’s, morning	movements.jsonl	1	J318
+Briscoe’s, shift	movements.jsonl	6	J331–J336
+Briscoe’s, store	movements.jsonl	5	J326–J330
+Broad Street	findings.jsonl	4	L967–L970
+Broad Street	movements.jsonl	9	J744–J752
+Brown family	findings.jsonl	7	L576–L579, L585–L587
+Brown family	movements.jsonl	2	J189–J190
+Camera clock	findings.jsonl	3	L1519–L1521
+Cannery	findings.jsonl	2	L434–L435
+Cannery	movements.jsonl	3	J085–J086, J160
+Cannery visitors	findings.jsonl	11	L1973–L1983
+Cannery visitors	movements.jsonl	9	J1201–J1209
+Car witness	findings.jsonl	10	L2026–L2035
+Car witness	movements.jsonl	5	J1244–J1248
+Cars	findings.jsonl	6	L032–L036, L056
+Carter road	movements.jsonl	2	J154–J155
+Caruthers Mill	movements.jsonl	8	J565–J567, J576, J583–J586
+Case 1667	findings.jsonl	17	L391–L398, L405–L410, L428–L430
+Chestnut Grove	findings.jsonl	3	L1090–L1092
+Chestnut Grove	movements.jsonl	3	J665–J667
+Chevrolet bodies	findings.jsonl	5	L827–L831
+Church	movements.jsonl	1	J090
+Church reports	findings.jsonl	1	L1835
+Clarke court	findings.jsonl	1	L1515
+Clifford’s walk	findings.jsonl	9	L267–L275
+Clothing	physical.jsonl	12	F102–F112, F117
+Clothing	findings.jsonl	7	L1828–L1833, L1836
+Cook’s fuel	findings.jsonl	1	L1309
+Cooper family	findings.jsonl	13	L800–L810, L820–L821
+Cooper gate	movements.jsonl	12	J408–J419
+Cotton field	findings.jsonl	3	L509–L511
+Cotton field	movements.jsonl	3	J138–J140
+Cowpens	findings.jsonl	10	L184–L187, L784–L786, L811, L876, L889
+Cowpens	movements.jsonl	3	J388–J390
+Craft	movements.jsonl	4	J029–J032
+Cutoff road	findings.jsonl	11	L595–L604, L607
+Cutoff road	movements.jsonl	9	J192–J200
+Cyclist interval	findings.jsonl	11	L1276–L1279, L1313–L1319
+Dairy	findings.jsonl	6	L399–L404
+Dairy	movements.jsonl	1	J076
+Daniel sources	findings.jsonl	8	L849–L851, L873–L875, L1664–L1665
+December warnings	findings.jsonl	11	L2010–L2020
+December warnings	movements.jsonl	9	J1232–J1240
+December witnesses	findings.jsonl	1	L1330
+Discharge register	findings.jsonl	10	L1918–L1927
+Discharge register	movements.jsonl	8	J1162–J1169
+Dorsey bond	findings.jsonl	2	L867–L868
+Dorsey bond	movements.jsonl	1	J462
+Dorsey gun	movements.jsonl	1	J1148
+Dorsey shotgun	physical.jsonl	3	F198–F200
+Dorsey shotgun	findings.jsonl	4	L1890–L1893
+Drawer gun	findings.jsonl	4	L1863–L1866
+Driver and ice plant	release.jsonl	12	K061–K072
+Driver checks	findings.jsonl	12	L110–L121
+Dusk traffic	findings.jsonl	5	L176–L178, L200–L201
+Earlier bond	findings.jsonl	15	L631–L641, L906–L907, L1077–L1078
+Earlier bond	movements.jsonl	1	J494
+Earlier history	findings.jsonl	1	L159
+Early campaign	findings.jsonl	8	L1606–L1609, L1615–L1618
+Early campaign	movements.jsonl	3	J949–J951
+Early turn	findings.jsonl	8	L614–L621
+Eastern road	findings.jsonl	2	L1248–L1249
+Eastville	findings.jsonl	11	L1061–L1068, L1072, L1284–L1285
+Election contacts	movements.jsonl	10	J1033–J1042
+Eli and the game	findings.jsonl	3	L1300–L1302
+Employees	movements.jsonl	1	J091
+Enna road	findings.jsonl	12	L123–L134
+Evans road	findings.jsonl	6	L144–L149
+Evening	findings.jsonl	2	L075–L076
+Evening visit	findings.jsonl	11	L1962–L1972
+Evening visit	movements.jsonl	9	J1192–J1200
+Express receipts	findings.jsonl	1	L1879
+Factory car	movements.jsonl	6	J1183–J1188
+Factory return	findings.jsonl	6	L1951–L1956
+Factory traffic	findings.jsonl	3	L237–L239
+Family	movements.jsonl	1	J660
+Family checks	findings.jsonl	8	L207–L213, L218
+Farm day	findings.jsonl	6	L188–L193
+Farmer family	findings.jsonl	3	L276–L278
+Farmer household	findings.jsonl	17	L299–L315
+Farmers	movements.jsonl	16	J033–J048
+Federal witness case	findings.jsonl	12	L1453–L1464
+Feed mill	findings.jsonl	7	L083–L089
+Field road	findings.jsonl	11	L530–L539, L588
+Field road	movements.jsonl	5	J162–J166
+File routing	physical.jsonl	2	F212–F213
+Fire alarm	movements.jsonl	6	J1013–J1018
+Firearm records	findings.jsonl	1	L1815
+First alarm	findings.jsonl	15	L1761–L1775
+First alarm	movements.jsonl	7	J1065–J1071
+First call	findings.jsonl	11	L005–L014, L099
+First response	movements.jsonl	3	J977–J979
+Fishing	findings.jsonl	2	L284–L285
+Fishing reports	findings.jsonl	19	L890–L905, L908–L910
+Fishing reports	movements.jsonl	13	J481–J493
+Florida journey	findings.jsonl	10	L1908–L1917
+Florida journey	movements.jsonl	8	J1154–J1161
+Ford and Parrish	movements.jsonl	12	J884–J895
+Ford brothers	findings.jsonl	6	L1478–L1479, L1487–L1488, L1492–L1493
+Ford chronology	findings.jsonl	5	L1497–L1498, L1512–L1514
+Ford households	findings.jsonl	4	L1489–L1491, L1505
+Ford inquiry	movements.jsonl	4	J896–J899
+Ford names in 1946	findings.jsonl	3	L1494–L1496
+Ford plates	findings.jsonl	12	L2090–L2101
+Ford plates	movements.jsonl	6	J1277–J1282
+Foster Hester	findings.jsonl	4	L863–L866
+Foster household	findings.jsonl	4	L348–L351
+Fosters	movements.jsonl	7	J056–J062
+Friday at the scene	movements.jsonl	2	J460–J461
+Friday morning	findings.jsonl	21	L411–L427, L431–L433, L444
+Friday news	findings.jsonl	3	L1290–L1292
+Friday trip	movements.jsonl	5	J078, J080–J083
+Fulton records	findings.jsonl	11	L2125–L2135
+Funeral vehicles	movements.jsonl	17	J900–J916
+Garage and factory	movements.jsonl	3	J1220–J1222
+Goats	findings.jsonl	7	L040–L046
+Good Hope	findings.jsonl	3	L108–L109, L526
+Good Hope	movements.jsonl	6	J022–J026, J028
+Good Hope cannery	findings.jsonl	1	L1208
+Good Hope cannery	movements.jsonl	1	J740
+Good Hope schools	findings.jsonl	3	L870–L872
+Good Hope shoppers	findings.jsonl	1	L1215
+Good Hope turn	movements.jsonl	7	J362–J368
+Gratis	movements.jsonl	5	J756–J760
+Gratis building	findings.jsonl	2	L1230–L1231
+Greensboro truck	findings.jsonl	22	L1121–L1137, L1143–L1147
+Greensboro truck	movements.jsonl	10	J679–J688
+Griffie household	findings.jsonl	9	L334–L341, L355
+Griffie household	movements.jsonl	7	J049–J055
+Grimes family	findings.jsonl	3	L1148–L1150
+Grist mill	findings.jsonl	34	L047–L055, L057–L063, L224–L236, L249–L253
+Gully	findings.jsonl	3	L1884–L1886
+Gully	movements.jsonl	2	J1143–J1144
+Hanson	movements.jsonl	7	J285–J291
+Hanson afternoon	findings.jsonl	4	L751–L754
+Hanson travel	movements.jsonl	1	J1124
+Hardware	findings.jsonl	1	L1213
+Hardware inquiry	movements.jsonl	1	J1149
+Hardy’s store	findings.jsonl	1	L1283
+Hardy’s store	movements.jsonl	2	J798–J799
+Harper trip	findings.jsonl	3	L852–L854
+Harper trip	movements.jsonl	6	J452–J457
+Harris timing	findings.jsonl	1	L1880
+Harris trip	movements.jsonl	4	J1134–J1137
+Harris visit	findings.jsonl	5	L194–L195, L202–L204
+Harrison brothers	findings.jsonl	10	L2102–L2111
+Harrison brothers	movements.jsonl	4	J1283–J1286
+Harrison examinations	physical.jsonl	4	F201–F204
+Harrison examinations	findings.jsonl	2	L1894–L1895
+Hebron	findings.jsonl	8	L1017–L1018, L1041–L1044, L1047–L1048
+Hebron road	findings.jsonl	19	L1025–L1040, L1045–L1046, L1049
+Hector wagon	findings.jsonl	9	L500–L508
+Hector wagon	movements.jsonl	7	J131–J137
+Henry interviews	findings.jsonl	11	L812–L819, L822–L824
+Hester road timing	findings.jsonl	9	L1942–L1950
+High Shoals	findings.jsonl	11	L780–L783, L1244–L1247, L1270–L1272
+High Shoals	movements.jsonl	13	J351–J355, J768–J775
+Highway 78	findings.jsonl	1	L1381
+Highway 78	movements.jsonl	18	J547–J564
+Highway 78 gully	physical.jsonl	6	F187–F192
+Hog Mountain	findings.jsonl	10	L855–L856, L998–L1003, L1310–L1311
+Hog Mountain	movements.jsonl	24	J543–J544, J546, J568–J571, J589–J594, J596–J601, J621–J624, J689
+Hollis location	movements.jsonl	1	J1125
+Hospital	findings.jsonl	14	L169–L175, L196–L199, L1180–L1182
+Hospital	movements.jsonl	3	J722–J724
+House repair	movements.jsonl	3	J700, J730–J731
+Howard assistance	movements.jsonl	9	J965–J973
+Howard file 44-1487	physical.jsonl	7	F162–F168
+Howard tests	findings.jsonl	3	L1868–L1870
+Hudgins wreck	findings.jsonl	2	L1899–L1900
+Hudgins wreck	movements.jsonl	4	J1150–J1153
+Huff family	findings.jsonl	4	L1006–L1009
+Ice plant	findings.jsonl	33	L064–L074, L1686–L1707
+Ice plant	movements.jsonl	12	J1001–J1012
+Ice plant and café	findings.jsonl	3	L1400–L1401, L1413
+Ice plant and café	movements.jsonl	3	J869–J871
+Ice plant photographs	findings.jsonl	11	L2061–L2071
+Ice worker	findings.jsonl	7	L1434–L1440
+Initial inventory	physical.jsonl	1	F001
+Inquest	findings.jsonl	4	L001–L004
+Inquest	movements.jsonl	1	J063
+Inquest cars	findings.jsonl	21	L1554–L1574
+Inquest cars	movements.jsonl	22	J917–J938
+Inquest file	findings.jsonl	22	L1575–L1596
+Inquest file	movements.jsonl	10	J939–J948
+Jackson and the Army	findings.jsonl	10	L1331–L1340
+Jackson and the Thrashers	findings.jsonl	9	L1344–L1352
+Jail canvass	movements.jsonl	24	J809–J832
+Jail dates	findings.jsonl	18	L921–L935, L1373–L1375
+Jail departure	findings.jsonl	6	L255–L260
+Jail morning	findings.jsonl	5	L164–L168
+Jail street	movements.jsonl	3	J511–J513
+Jail visit	findings.jsonl	18	L1153–L1164, L1177–L1179, L1183–L1185
+Jail visit	movements.jsonl	9	J691–J694, J717–J721
+Jail visitors	findings.jsonl	10	L938–L941, L948–L950, L952–L954
+Jail visitors	movements.jsonl	6	J501–J505, J507
+Jail walk	movements.jsonl	9	J833–J841
+Jail warning	findings.jsonl	10	L1708–L1714, L1725–L1727
+Jail warning	movements.jsonl	7	J1029–J1032, J1043–J1045
+January arrests	movements.jsonl	2	J1132–J1133
+January context	movements.jsonl	5	J1264–J1268
+January recovery	physical.jsonl	1	F155
+January trial	findings.jsonl	13	L2112–L2124
+January visits	findings.jsonl	12	L2049–L2060
+January visits	movements.jsonl	8	J1256–J1263
+Joe Parrish	findings.jsonl	5	L155–L158, L163
+Jones household	movements.jsonl	3	J478–J480
+July 19 truck	findings.jsonl	19	L642–L660
+Lab references	findings.jsonl	1	L1867
+Laboratory trail	findings.jsonl	6	L1901–L1904, L1906–L1907
+Later review	physical.jsonl	5	F214–F218
+Later ride	movements.jsonl	1	J092
+Later visit	movements.jsonl	1	J743
+Lead	physical.jsonl	1	F016
+Left rear	findings.jsonl	5	L1280–L1282, L1304–L1305
+Liquor case	findings.jsonl	12	L1465–L1476
+Little family	findings.jsonl	2	L778–L779
+Little family	movements.jsonl	2	J360–J361
+Little Sandwich Shop	findings.jsonl	7	L832–L838
+Lowe visit	findings.jsonl	11	L1999–L2009
+Lowe visit	movements.jsonl	9	J1223–J1231
+Lower Good Hope	findings.jsonl	10	L787–L796
+Lower Good Hope	movements.jsonl	19	J369–J387
+Lunch	findings.jsonl	18	L376–L390, L436–L438
+Malcom family	findings.jsonl	4	L610–L613
+McElroy family	findings.jsonl	4	L1013–L1016
+McGhey porch	findings.jsonl	7	L493–L499
+McGhey porch	movements.jsonl	6	J125–J130
+Michael journey	movements.jsonl	3	J260–J262
+Mill ride	findings.jsonl	15	L1173–L1176, L1197, L1209–L1211, L1323–L1329
+Mill ride	movements.jsonl	17	J695, J701–J714, J741–J742
+Missing page	findings.jsonl	4	L1050–L1053
+Monroe cafés	findings.jsonl	18	L1379–L1380, L1387–L1395, L1398–L1399, L1408–L1412
+Monroe cafés	movements.jsonl	21	J842–J860, J867–J868
+Monroe contacts	release.jsonl	13	K045–K057
+Monroe errands	findings.jsonl	17	L548–L564
+Monroe errands	movements.jsonl	12	J172–J178, J181–J185
+Monroe garage	findings.jsonl	6	L1402–L1407
+Monroe garage	movements.jsonl	6	J861–J866
+Monroe highway	movements.jsonl	2	J203–J204
+Monroe road	movements.jsonl	1	J105
+Monroe stops	findings.jsonl	14	L1928–L1941
+Monroe stops	movements.jsonl	13	J1170–J1182
+Monroe stores	findings.jsonl	9	L1199, L1214, L1217–L1222, L1225
+Monroe streets	findings.jsonl	1	L608
+Monroe streets	movements.jsonl	1	J202
+Monroe visit	movements.jsonl	2	J1120–J1121
+Monroe, police	movements.jsonl	4	J356–J359
+Monroe, trunk	findings.jsonl	4	L774–L777
+Monroe, trunk	movements.jsonl	11	J340–J350
+Morning and noon	release.jsonl	10	K017–K026
+Morning truck	findings.jsonl	20	L661–L680
+Morning truck	movements.jsonl	15	J064, J228–J241
+Moseley corner	findings.jsonl	8	L540–L547
+Moseley corner	movements.jsonl	5	J167–J171
+Mount Carmel	findings.jsonl	7	L1263–L1269
+Mount Carmel	movements.jsonl	4	J781–J784
+Mount Vernon bottles	movements.jsonl	3	J1140–J1142
+Mount Vernon road	physical.jsonl	2	F185–F186
+Mud bank	physical.jsonl	4	F036–F039
+Named firearms	physical.jsonl	2	F074–F075
+Neighbor visit	findings.jsonl	4	L1286–L1289
+Neighbor visit	movements.jsonl	3	J795–J797
+Night car	movements.jsonl	2	J657–J658
+Noon visit	findings.jsonl	27	L1094–L1120
+Noon visit	movements.jsonl	11	J668–J678
+November file numbers	physical.jsonl	5	F157–F161
+Numbering	physical.jsonl	4	F024, F219–F221
+Oconee roads	findings.jsonl	18	L316–L333
+October interview	findings.jsonl	12	L1652–L1663
+October interview	movements.jsonl	3	J974–J976
+Office and window	release.jsonl	19	K030–K044, K058–K060, K092
+Officer Jones	findings.jsonl	5	L1448–L1452
+Officer Jones	movements.jsonl	3	J881–J883
+Official calls	findings.jsonl	6	L135–L140
+Original media	findings.jsonl	2	L2080–L2081
+Other .32-20 reports	physical.jsonl	1	F196
+Other Peters	movements.jsonl	3	J449–J451
+Overall plant	findings.jsonl	6	L580–L584, L594
+Overall plant	movements.jsonl	3	J186–J188
+Paint	physical.jsonl	2	F090–F091
+Paint words	findings.jsonl	2	L1306–L1307
+Palmer exhibits	findings.jsonl	3	L1887–L1889
+Palmer households	findings.jsonl	8	L2082–L2089
+Palmer households	movements.jsonl	4	J1273–J1276
+Palmer samples	physical.jsonl	4	F193–F195, F197
+Pannell truck	findings.jsonl	15	L469–L477, L520–L525
+Pannell truck	movements.jsonl	9	J106–J110, J156–J159
+Parrish family	findings.jsonl	1	L1482
+Parrish family	movements.jsonl	13	J602–J613, J619
+Parrish holdings	findings.jsonl	1	L1486
+Parrish names	findings.jsonl	3	L1483–L1485
+Passenger	findings.jsonl	11	L356–L363, L373–L375
+Passing drivers	findings.jsonl	8	L2072–L2079
+Passing drivers	movements.jsonl	4	J1269–J1272
+Pawn research	findings.jsonl	2	L1872–L1873
+Pellets	physical.jsonl	4	F002–F005
+Peppers names	movements.jsonl	1	J1126
+Peters arms	findings.jsonl	8	L1838–L1845
+Peters chain	physical.jsonl	11	F118–F128
+Peters household	findings.jsonl	6	L942–L947
+Peters household	movements.jsonl	1	J506
+Peters names	findings.jsonl	10	L839–L848
+Peters revolver	findings.jsonl	1	L1877
+Phillips	movements.jsonl	4	J065–J068
+Photograph	findings.jsonl	14	L1666–L1675, L1682–L1685
+Photographs	physical.jsonl	2	F072–F073
+Photographs	movements.jsonl	20	J980–J994, J996–J1000
+Pickup and road	release.jsonl	11	K073–K082, K093
+Pickup truck	findings.jsonl	10	L261–L266, L280–L283
+Plant	movements.jsonl	3	J087–J089
+Plymouth	findings.jsonl	5	L1957–L1961
+Plymouth comparison	movements.jsonl	3	J1189–J1191
+Porch timing	findings.jsonl	5	L1756–L1760
+Porch timing	movements.jsonl	8	J1057–J1064
+Powell’s farm	movements.jsonl	4	J1104–J1107
+Press photographs	findings.jsonl	6	L1676–L1681
+Press timing	findings.jsonl	1	L1871
+Prior Friday	movements.jsonl	23	J205–J227
+Queen family	findings.jsonl	2	L1054–L1055
+Radio shop	findings.jsonl	6	L984–L989
+Record control	findings.jsonl	2	L205–L206
+Recording	findings.jsonl	4	L1256–L1259
+Recording	movements.jsonl	2	J787–J788
+Recovered bullets	findings.jsonl	8	L1787–L1794
+Recovery	physical.jsonl	3	F006–F008
+Release contacts	findings.jsonl	11	L1776–L1777, L1779–L1786, L1905
+Release contacts	movements.jsonl	6	J1072–J1077
+Release news	findings.jsonl	19	L1728–L1746
+Release news	movements.jsonl	11	J1046–J1056
+Report pages	findings.jsonl	6	L857–L862
+Reporting team	movements.jsonl	1	J995
+Response	findings.jsonl	3	L015–L016, L122
+Retail inquiries	physical.jsonl	3	F207–F209
+Return drive	findings.jsonl	10	L1250–L1255, L1260–L1262, L1273
+Revolver bullets	physical.jsonl	7	F009–F013, F044–F045
+Revolver comparisons	physical.jsonl	3	F169, F172, F177
+Revolver comparisons	findings.jsonl	1	L1874
+Revolver custody	physical.jsonl	2	F040–F041
+Revolver inquiries	physical.jsonl	9	F170–F171, F174, F179–F184
+Revolver inquiries	findings.jsonl	1	L1878
+Revolver submissions	physical.jsonl	4	F173, F175–F176, F178
+Revolver submissions	findings.jsonl	2	L1875–L1876
+Ridgeway	movements.jsonl	1	J153
+River cases	physical.jsonl	5	F031–F035
+River cases	findings.jsonl	9	L1795–L1803
+River shells	physical.jsonl	3	F018–F020
+Road day	findings.jsonl	1	L951
+Road day	movements.jsonl	3	J508–J510
+Road names	findings.jsonl	3	L352–L354
+Road survey	findings.jsonl	1	L1080
+Road survey	movements.jsonl	8	J638–J641, J661–J664
+Roads	findings.jsonl	3	L037–L039
+Rocky Branch	findings.jsonl	8	L990–L997
+Rolling store	physical.jsonl	2	F205–F206
+Rolling store	movements.jsonl	3	J1145–J1147
+Rope comparisons	physical.jsonl	8	F092–F099
+Rope context	physical.jsonl	2	F100–F101
+Rope custody	findings.jsonl	4	L1816–L1819
+Rope laboratory	physical.jsonl	6	F084–F089
+Rope laboratory	findings.jsonl	5	L1820–L1824
+Rope recovery	physical.jsonl	8	F076–F083
+Rope reports	findings.jsonl	3	L1825–L1827
+Route choice	findings.jsonl	9	L1747–L1755
+Sanders	movements.jsonl	1	J075
+Sawmill	findings.jsonl	9	L364–L372
+Scene access	findings.jsonl	1	L1804
+Scene access	movements.jsonl	26	J1078–J1103
+Scene visits	physical.jsonl	2	F057–F058
+Scott family	findings.jsonl	1	L1079
+Search	physical.jsonl	2	F042–F043
+Second creek road	findings.jsonl	3	L797–L799
+Second creek road	movements.jsonl	17	J391–J407
+Second visit	findings.jsonl	11	L017–L026, L609
+Service station	findings.jsonl	4	L1648–L1651
+Shannon family	findings.jsonl	3	L1056–L1058
+Shell delivery	findings.jsonl	3	L1896–L1898
+Shop, Peters	movements.jsonl	11	J438–J448
+Shotgun comparisons	physical.jsonl	5	F052–F056
+Shotgun inquiries	physical.jsonl	1	F210
+Side roads	movements.jsonl	10	J572–J575, J577–J582
+Sikes inquiry	findings.jsonl	6	L1499–L1504
+Sims family	findings.jsonl	4	L1010–L1012, L1019
+Smith homes	movements.jsonl	14	J464–J477
+Smith households	findings.jsonl	12	L877–L888
+Smith’s	movements.jsonl	5	J804–J808
+Snows Mill	findings.jsonl	4	L1242–L1243, L1274–L1275
+Snows Mill	movements.jsonl	10	J776–J780, J785–J786, J789–J791
+Snow’s Mill	findings.jsonl	20	L445–L460, L465–L468
+Snow’s Mill	movements.jsonl	16	J093–J096, J099–J100, J104, J242–J250
+Snow’s Mill crossing	findings.jsonl	20	L681–L693, L701–L707
+Source of names	findings.jsonl	5	L219–L223
+St. Louis trip	movements.jsonl	1	J458
+State 53	findings.jsonl	3	L1069–L1071
+State 53	movements.jsonl	12	J625–J636
+State jury	findings.jsonl	1	L1444
+Statham car	findings.jsonl	5	L1294–L1297, L1312
+Statham car	movements.jsonl	4	J800–J803
+Station clocks	findings.jsonl	10	L240–L248, L254
+Station guns	findings.jsonl	4	L1848–L1851
+Station names	findings.jsonl	4	L214–L217
+Station sale	findings.jsonl	8	L1855–L1862
+Station sale	movements.jsonl	4	J1127–J1130
+Station transactions	physical.jsonl	5	F150–F154
+Stewart	findings.jsonl	2	L605–L606
+Stewart	movements.jsonl	23	J001–J021, J027, J201
+Stewart neighbors	findings.jsonl	2	L825–L826
+Stewart neighbors	movements.jsonl	4	J431–J432, J436–J437
+Stewart trip	movements.jsonl	1	J1131
+Store	findings.jsonl	2	L090–L091
+Store	movements.jsonl	1	J545
+Store road	movements.jsonl	1	J433
+Store sighting	findings.jsonl	5	L179–L183
+Sunday delay	findings.jsonl	4	L1081–L1084
+Sunday family	findings.jsonl	4	L1085–L1088
+Sunday family	movements.jsonl	15	J642–J656
+Sunday route	findings.jsonl	1	L1093
+Survey origin	findings.jsonl	3	L628–L630
+The Brooks file	findings.jsonl	19	L1534–L1548, L1550–L1553
+The cleaner	findings.jsonl	1	L1549
+The Murray family	findings.jsonl	25	L1353–L1372, L1382–L1386
+The second Chevrolet	findings.jsonl	8	L565–L572
+The Spears farm	findings.jsonl	6	L622–L627
+Thrasher household	findings.jsonl	4	L461–L464
+Thrasher records	findings.jsonl	3	L1341–L1343
+Thursday night	findings.jsonl	1	L1089
+Tillman	movements.jsonl	1	J595
+Tillman crossing	findings.jsonl	24	L478–L492, L512–L519, L1060
+Tillman crossing	movements.jsonl	27	J111–J124, J141–J152, J620
+Tillman family	findings.jsonl	1	L1059
+Tire evidence	physical.jsonl	1	F211
+Toward Monroe	release.jsonl	3	K027–K029
+Towler contacts	findings.jsonl	2	L978, L983
+Towler contacts	movements.jsonl	1	J542
+Towler Friday	findings.jsonl	5	L974–L977, L1203
+Towler Friday	movements.jsonl	9	J534–J541, J729
+Towler household	findings.jsonl	7	L971–L973, L979–L982
+Towler household	movements.jsonl	5	J529–J533
+Towler trip	findings.jsonl	12	L955–L966
+Towler trip	movements.jsonl	15	J514–J528
+Towler’s Woods	findings.jsonl	22	L743–L750, L755–L768
+Transcript search	findings.jsonl	3	L1445–L1447
+Tree marks	physical.jsonl	6	F059–F064
+Tree marks	findings.jsonl	5	L1805–L1809
+Turnaround	findings.jsonl	18	L028–L031, L077–L082, L100–L107
+Two federal cases	findings.jsonl	3	L1441–L1443
+Two Iveys	findings.jsonl	3	L573–L575
+Two mills	findings.jsonl	3	L527–L529
+Two mills	movements.jsonl	1	J161
+Two outings	findings.jsonl	15	L1984–L1998
+Two outings	movements.jsonl	10	J1210–J1219
+Two stores	findings.jsonl	7	L092–L098
+Two swimmers	findings.jsonl	8	L150–L154, L160–L162
+Union Chapel	findings.jsonl	5	L1204–L1207, L1212
+Union Chapel	movements.jsonl	9	J459, J732–J739
+Vehicle attribution	findings.jsonl	1	L1834
+Vehicle check	findings.jsonl	1	L1778
+Verner .38	physical.jsonl	1	F156
+Verner itinerary	movements.jsonl	10	J1019–J1028
+Video and visit	findings.jsonl	5	L1610–L1614
+Visitors	movements.jsonl	2	J077, J079
+Visitors’ finds	physical.jsonl	7	F065–F071
+Visitors’ finds	findings.jsonl	5	L1810–L1814
+Wadding	physical.jsonl	2	F017, F021
+Walk to Aycock’s	findings.jsonl	6	L342–L347
+Washington Street	findings.jsonl	25	L1216, L1223–L1224, L1376–L1378, L1396–L1397, L1414–L1428, L1432–L1433
+Washington Street	movements.jsonl	11	J753–J755, J872–J877, J879–J880
+Wednesday	findings.jsonl	4	L1073–L1076
+Wednesday	movements.jsonl	1	J637
+Weldon	findings.jsonl	5	L439–L443
+West approach	findings.jsonl	3	L1429–L1431
+Western Auto	findings.jsonl	2	L592–L593
+Western Auto	movements.jsonl	2	J179–J180
+Wexler recordings	findings.jsonl	4	L1509–L1511, L1518
+Whitehead family	findings.jsonl	8	L1522–L1529
+Whitehead property	findings.jsonl	4	L1530–L1533
+Whitley party	findings.jsonl	3	L1200–L1202
+Whitley party	movements.jsonl	4	J725–J728
+Williams	movements.jsonl	7	J069–J074, J084
+Williams road	findings.jsonl	5	L141–L143, L1021–L1022
+Willys	movements.jsonl	3	J792–J794
+Willys comparison	findings.jsonl	4	L1298–L1299, L1303, L1308
+Willys inquiry	findings.jsonl	1	L1293
+Willys sales	findings.jsonl	3	L1320–L1322
+Wolf Creek	findings.jsonl	7	L1138–L1142, L1151–L1152
+Wolf Creek	movements.jsonl	1	J690
+Woods, bicycle	movements.jsonl	1	J296
+Woods, campaign	movements.jsonl	3	J309–J311
+Woods, church	movements.jsonl	8	J301–J308
+Woods, hunt	movements.jsonl	6	J312–J317
+Woods, preacher	movements.jsonl	1	J297
+Woods, second voting party	movements.jsonl	3	J298–J300
+Woods, voting meeting	movements.jsonl	4	J292–J295
+Worker interviews	findings.jsonl	13	L2036–L2048
+Worker interviews	movements.jsonl	7	J1249–J1255
+Wrapping paper	physical.jsonl	4	F113–F116
+Wrapping paper	findings.jsonl	1	L1837
+Young and Howard	findings.jsonl	9	L1597–L1605
+Young reports	findings.jsonl	22	L1626–L1647
+Young reports	movements.jsonl	8	J957–J964
