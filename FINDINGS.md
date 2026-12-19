@@ -2,6 +2,8 @@
 
 **Active investigation · 18 December 2026** · [Overview](README.md) · [Research checks](CHECKS.md) · [Open questions](OPEN.md)
 
+**Follow-up** · The [December 19 findings](STUDIES-2026-12-19.md) examine the Atlanta summary request, the alleged signal and the chain of custody of physical exhibits. The chronology below preserves the December 18 assessment.
+
 The most secure progress concerns who could know different parts of the journey, the independence of witnesses and the timing limits on later accounts. We have not established a perpetrator or organizer. Each code with a colon opens a federal file at the first cited PDF page. The B, L, J, P, S, X and V references are searchable in the [casebook](Casebook.html) or with [search.py](search.py).
 
 ## The families and the public record

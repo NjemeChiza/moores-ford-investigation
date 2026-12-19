@@ -1,5 +1,11 @@
 # Research history
 
+**19 December 2026 · The Atlanta summary request and the timing of the ambush**
+
+* The [December 19 findings](STUDIES-2026-12-19.md) cover B89–B160. Read the [study table](data/studies-2026-12-19.tsv) separately from the December 18 casebook and search index. Source links point to public records. The study numbers continue the earlier sequence.
+* B101 adds a laboratory search for F172 and L1874. B109 adds the injured person’s contrary account to B42-24 and L1505. B151 qualifies the garage name in L1402. B155 revisits the link between F076 and Q30. The earlier entries retain their identifiers.
+* B159–B160 distinguish an Atlanta assignment in 2011 from the later Justice Department review. Copies of the same assignment in different case files count once.
+
 **18 December 2026 · The January trial · Active investigation**
 
 * B86–88 and L2102–2135 check family names in a later memorandum and locate the January 1953 trial, its reported jury result and conflicting sentence figures. The [trial guide](TRIAL.md) explains which facts the discovery establishes and what remains unverified.

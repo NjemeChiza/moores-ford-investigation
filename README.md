@@ -1,6 +1,6 @@
 # Moore’s Ford, Georgia · July 25, 1946
 
-**Active independent historical investigation** · Research snapshot of 18 December 2026 · **Unsolved**
+**Active independent historical investigation** · Research update of 19 December 2026 · **Unsolved**
 
 George W. Dorsey, Mae Murray Dorsey, Dorothy Dorsey Malcom and Roger Malcom were murdered by a white mob near the Apalachee River between Walton and Oconee counties. George and Dorothy were siblings. Their families had spent days seeking Roger’s release from the Walton County jail. No one was prosecuted for the four murders.
 
@@ -11,6 +11,8 @@ George W. Dorsey, Mae Murray Dorsey, Dorothy Dorsey Malcom and Roger Malcom were
 This is a public research record with AI-assisted analysis. It is separate from the government investigation. A name can denote a witness, victim, relative, official or person investigated. Treat each allegation as a claim by its stated source. Nothing in this edition establishes who committed or organized the murders.
 
 **New documentary finding.** The [January 1953 trial](TRIAL.md) mentioned in a later FBI review took place. Contemporary reporting helps correct the record search. Whether the defendant made the predicted disclosure about Moore’s Ford is still unknown.
+
+**19 December 2026** · [Read the new findings](STUDIES-2026-12-19.md) or [download the study table](data/studies-2026-12-19.tsv). The 72 new entries (B89–B160) include an FBI instruction to prepare an Atlanta summary, a handoff recorded on an inquest copy and checks on claims of a departure signal. Each entry links to public sources and identifies evidence that could change the assessment.
 
 ## Start with one question
 
@@ -45,10 +47,10 @@ python3 search.py --specimen Q18
 python3 search.py --id F155 --links
 ```
 
-Use quotes around phrases. Default output is limited to five entries. The casebook works offline except when a reader chooses an external link. The data files contain the same research notes in smaller parts. Loading both copies adds no evidence.
+Use quotes around phrases. Default output is limited to five entries. The casebook works offline except when a reader chooses an external link. The JSONL files contain the same research notes in smaller parts. Search the December 19 supplement separately in the browser or its TSV table. Loading both copies adds no evidence.
 
 ## Coverage
 
-The [Review Board’s case inventory](<https://www.coldcaserecords.gov/content/cases/1946-07-25-moores-ford-bridge-lynching/>) is a partial release. We checked 58 PDFs containing 9,907 pages and a separate recording. The searchable material in this edition includes 2,135 finding notes, 1,286 movement entries, 76 indexed vehicle entries, 221 physical evidence entries, 94 release records, 62 recording intervals and text from 88 studies. These overlap. Vehicle entries include duplicates. Many movements are reported or disputed. Searches cannot recover withheld records.
+The [Review Board’s case inventory](<https://www.coldcaserecords.gov/content/cases/1946-07-25-moores-ford-bridge-lynching/>) is a partial release. We checked 58 PDFs containing 9,907 pages and a separate recording. The December 18 offline casebook and its search index include 2,135 finding notes, 1,286 movement entries, 76 indexed vehicle entries, 221 physical evidence entries, 94 release records, 62 recording intervals and text from 88 studies. These overlap. Vehicle entries include duplicates. Many movements are reported or disputed. Searches cannot recover withheld records.
 
 This repository contains analysis and source links. It omits the large illustrated packets, third-party scan collections, original media, private correspondence and working files. Source archives may contain racist language, distressing descriptions, personal information and images. Please use the citations with care. Do not publish private contact details or approach families based on these notes.

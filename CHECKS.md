@@ -2,7 +2,9 @@
 
 **Active historical investigation.** Review the relevant row before spending time on the same search. The last column identifies evidence that could materially change the result. A new spelling, independent source or reproducible error is always worth considering.
 
-Study IDs identify pages in [the casebook](Casebook.html) and [the text data](data/studies.jsonl). For example, search `B52-13` for page 13 of the release study. For a single sentence or source, use the [query guide](METHOD.md). Each study includes limits. No line establishes that anyone named in it participated in the murders.
+**Continuation** · [December 19 findings](STUDIES-2026-12-19.md) and [filterable table](data/studies-2026-12-19.tsv) cover B89–B160. They have separate public source links and checks for reopening each question.
+
+In the December 18 edition, study IDs identify pages in [the casebook](Casebook.html) and [the text data](data/studies.jsonl). For example, search `B52-13` for page 13 of the release study. For a single sentence or source, use the [query guide](METHOD.md). Each study includes limits. No line establishes that anyone named in it participated in the murders.
 
 ## Original recordings and photographs
 
