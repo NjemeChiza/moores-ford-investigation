@@ -12,7 +12,9 @@ This is a public research record with AI-assisted analysis. It is separate from 
 
 **New documentary finding.** The [January 1953 trial](TRIAL.md) mentioned in a later FBI review took place. Contemporary reporting helps correct the record search. Whether the defendant made the predicted disclosure about Moore’s Ford is still unknown.
 
-**20 December 2026** · [Read the latest findings](STUDIES-2026-12-20.md) or [download the study table](data/studies-2026-12-20.tsv). These 60 studies (B161–B220) examine the last errands in Monroe, what could be seen from the bridge, gaps in the surviving files and the origins of reported warnings.
+**20 December 2026 · Second update** · [Read the latest findings](STUDIES-2026-12-20-B.md) or [download the study table](data/studies-2026-12-20-b.tsv). B221–B284 trace a witness’s change of date, test the nine-minute trip to the jail and compare two July photographs with the county jail. The earlier visit and Roger’s release were separate events.
+
+**20 December 2026 · First update** · [Read B161–B220](STUDIES-2026-12-20.md) or [download the study table](data/studies-2026-12-20.tsv). These 60 studies (B161–B220) examine the last errands in Monroe, what could be seen from the bridge, gaps in the surviving files and the origins of reported warnings.
 
 **19 December 2026** · [Read the previous findings](STUDIES-2026-12-19.md) or [download the study table](data/studies-2026-12-19.tsv). The 72 new entries (B89–B160) include an FBI instruction to prepare an Atlanta summary, a handoff recorded on an inquest copy and checks on claims of a departure signal. Each entry links to public sources and identifies evidence that could change the assessment.
 

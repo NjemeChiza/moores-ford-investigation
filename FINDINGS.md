@@ -2,7 +2,9 @@
 
 **Active investigation · 18 December 2026** · [Overview](README.md) · [Research checks](CHECKS.md) · [Open questions](OPEN.md)
 
-**20 December** · The [December 20 findings](STUDIES-2026-12-20.md) trace the Broad Street sighting, the bridge visibility test, a gap in the report outline and accounts of warnings in Monroe.
+**20 December · Second update** · [The first trip to the jail and the evidence for Thursday](STUDIES-2026-12-20-B.md) compares a witness’s corrected date with the later summary. The first jail visit and the afternoon release require separate timelines. The reconstructed readings cannot establish who was at the station at a particular minute.
+
+**20 December · First update** · The [December 20 findings](STUDIES-2026-12-20.md) trace the Broad Street sighting, the bridge visibility test, a gap in the report outline and accounts of warnings in Monroe.
 
 **Follow-up** · The [December 19 findings](STUDIES-2026-12-19.md) examine the Atlanta summary request, the alleged signal and the chain of custody of physical exhibits. The chronology below preserves the December 18 assessment.
 

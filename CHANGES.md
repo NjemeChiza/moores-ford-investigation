@@ -1,5 +1,11 @@
 # Research history
 
+**20 December 2026 · The first jail trip and the date of a family visit**
+
+* The [second update](STUDIES-2026-12-20-B.md) and [study table](data/studies-2026-12-20-b.tsv) add 64 studies, B221–B284. The original casebook and earlier supplements remain unchanged.
+* B231 qualifies B94 on the direction of a reported trip. B239 revisits J824, L1378 and B39. The disputed hour looks more like three than five, with some uncertainty.
+* B270–B274 separate the filling station sighting, a family visit corrected to Friday and a dated gasoline transaction. B275–B284 test what the timing, route and courthouse accounts can establish.
+
 **20 December 2026 · The last errands, the road and reports of warnings**
 
 * The [December 20 findings](STUDIES-2026-12-20.md) and [study table](data/studies-2026-12-20.tsv) add B161–B220. The December 18 casebook and December 19 supplement keep their original numbering.

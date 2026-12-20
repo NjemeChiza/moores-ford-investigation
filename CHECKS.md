@@ -2,7 +2,9 @@
 
 **Active historical investigation.** Review the relevant row before spending time on the same search. The last column identifies evidence that could materially change the result. A new spelling, independent source or reproducible error is always worth considering.
 
-**Latest studies** · [December 20 findings](STUDIES-2026-12-20.md) and [filterable table](data/studies-2026-12-20.tsv) cover B161–B220. Each entry gives a finding, a way to test it and selected public source links.
+**Latest studies** · [B221–B284](STUDIES-2026-12-20-B.md) and [filterable table](data/studies-2026-12-20-b.tsv) include the August 31 correction (B271), the station evidence (B273), the reconstructed clock (B277 and B282) and two possible bank landmarks (B284).
+
+**Earlier studies** · [December 20 findings](STUDIES-2026-12-20.md) and [filterable table](data/studies-2026-12-20.tsv) cover B161–B220. Each entry gives a finding, a way to test it and selected public source links.
 
 **Continuation** · [December 19 findings](STUDIES-2026-12-19.md) and [filterable table](data/studies-2026-12-19.tsv) cover B89–B160. They have separate public source links and checks for reopening each question.
 
