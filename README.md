@@ -1,6 +1,6 @@
 # Moore’s Ford, Georgia · July 25, 1946
 
-**Active independent historical investigation** · Research update of 19 December 2026 · **Unsolved**
+**Active independent historical investigation** · Research update of 20 December 2026 · **Unsolved**
 
 George W. Dorsey, Mae Murray Dorsey, Dorothy Dorsey Malcom and Roger Malcom were murdered by a white mob near the Apalachee River between Walton and Oconee counties. George and Dorothy were siblings. Their families had spent days seeking Roger’s release from the Walton County jail. No one was prosecuted for the four murders.
 
@@ -12,7 +12,9 @@ This is a public research record with AI-assisted analysis. It is separate from 
 
 **New documentary finding.** The [January 1953 trial](TRIAL.md) mentioned in a later FBI review took place. Contemporary reporting helps correct the record search. Whether the defendant made the predicted disclosure about Moore’s Ford is still unknown.
 
-**19 December 2026** · [Read the new findings](STUDIES-2026-12-19.md) or [download the study table](data/studies-2026-12-19.tsv). The 72 new entries (B89–B160) include an FBI instruction to prepare an Atlanta summary, a handoff recorded on an inquest copy and checks on claims of a departure signal. Each entry links to public sources and identifies evidence that could change the assessment.
+**20 December 2026** · [Read the latest findings](STUDIES-2026-12-20.md) or [download the study table](data/studies-2026-12-20.tsv). These 60 studies (B161–B220) examine the last errands in Monroe, what could be seen from the bridge, gaps in the surviving files and the origins of reported warnings.
+
+**19 December 2026** · [Read the previous findings](STUDIES-2026-12-19.md) or [download the study table](data/studies-2026-12-19.tsv). The 72 new entries (B89–B160) include an FBI instruction to prepare an Atlanta summary, a handoff recorded on an inquest copy and checks on claims of a departure signal. Each entry links to public sources and identifies evidence that could change the assessment.
 
 ## Start with one question
 
@@ -47,7 +49,7 @@ python3 search.py --specimen Q18
 python3 search.py --id F155 --links
 ```
 
-Use quotes around phrases. Default output is limited to five entries. The casebook works offline except when a reader chooses an external link. The JSONL files contain the same research notes in smaller parts. Search the December 19 supplement separately in the browser or its TSV table. Loading both copies adds no evidence.
+Use quotes around phrases. Default output is limited to five entries. The casebook works offline except when a reader chooses an external link. The JSONL files contain the same research notes in smaller parts. Search the December 19 and 20 supplements separately in the browser or in their TSV tables. Loading both copies adds no evidence.
 
 ## Coverage
 

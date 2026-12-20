@@ -1,5 +1,11 @@
 # Research history
 
+**20 December 2026 · The last errands, the road and reports of warnings**
+
+* The [December 20 findings](STUDIES-2026-12-20.md) and [study table](data/studies-2026-12-20.tsv) add B161–B220. The December 18 casebook and December 19 supplement keep their original numbering.
+* B166 and B168 identify two interviews the earlier page index missed. B169 separates a page listed in an outline from a difference in statement length. B179 revisits the surname behind L1394 and J860. B188 checks which cars an estimated time describes.
+* B194–B197 compare July photographs with the curb sighting and the downtown timing estimates. B204–B206 test the return journey. B219–B220 trace the sources of a jail allegation and reported street warnings.
+
 **19 December 2026 · The Atlanta summary request and the timing of the ambush**
 
 * The [December 19 findings](STUDIES-2026-12-19.md) cover B89–B160. Read the [study table](data/studies-2026-12-19.tsv) separately from the December 18 casebook and search index. Source links point to public records. The study numbers continue the earlier sequence.
