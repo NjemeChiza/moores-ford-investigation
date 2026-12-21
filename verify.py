@@ -108,6 +108,39 @@ def main():
     def table(stem):
         return list(csv.DictReader(read(data / (stem + '.tsv')).splitlines(), delimiter='\t'))
 
+    update = table('studies-2026-12-21-c')
+    article = read(root / 'STUDIES-2026-12-21-C.md')
+    require(len(update) == 79, 'Missing study in B386–B464')
+    for n, row in enumerate(update, 386):
+        code = f'B{n}'
+        require(row['study'] == code and all(row.values()), 'Missing study field ' + code)
+        require(f"### {code} · {row['subject']}" in article and
+                f"{row['finding']} {row['limits']}" in article, 'Study text mismatch ' + code)
+        locators, urls = row['locators'].split(), row['public_urls'].split()
+        require(len(set(locators)) == len(locators) == len(urls), 'Source pairs ' + code)
+        for url in urls:
+            check_url(url)
+
+    register = table('review-B464')
+    expected = {f'{r["file"]}:{i}' for r in table('coverage-2026-12-21')
+                for i in range(1, int(r['pdf_pages']) + 1)}
+    require(len(register) == 9907 and {r['position'] for r in register} == expected,
+            'Missing or duplicate PDF positions')
+    accessible = [r for r in register if r['accessible'] == 'yes']
+    require(len(accessible) == 8437 and all((r['review_flags'] == 'H') ==
+            (r['accessible'] == 'no') for r in register), 'Access classification')
+    require([sum(int(r[col]) for r in accessible) for col in ('cited_B385', 'cited_B464')]
+            == [3378, 3804], 'Accessible citation totals')
+    require([sum(flag in r['review_flags'] for r in accessible) for flag in 'NVS']
+            == [1807, 3775, 2475], 'Review counts')
+    final = [r for r in register if r['final_162'] != '-']
+    require(len(final) == 162 and all('V' in r['final_162'] for r in final),
+            'Final visual review')
+    require([sum(flag in r['final_162'] for r in final) for flag in 'SAD']
+            == [118, 64, 15] and sum(int(r['cited_B464']) for r in final) == 81,
+            'Final review classifications')
+    print('B386–B464, 9,907 PDF positions and the final 162 reviews verified.')
+
     physical = table('physical')
     mapped = {}
     for n, row in enumerate(physical, 1):

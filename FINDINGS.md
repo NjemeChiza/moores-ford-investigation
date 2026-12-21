@@ -1,6 +1,6 @@
 # What the evidence supports
 
-**Active investigation · 18 December 2026** · [Overview](README.md) · [Research checks](CHECKS.md) · [Open questions](OPEN.md)
+**[Reassessment through B464](REASSESSMENT.md) · 21 December 2026** · [Overview](README.md) · [Research checks](CHECKS.md) · [Open questions](OPEN.md)
 
 **21 December** · [The receipt study](STUDIES-2026-12-21.md) compares the July date in a worker’s statement with the January date in the agents’ description of a receipt. [The ice plant study](STUDIES-2026-12-21-B.md) distinguishes a report of conversation from evidence of what was said. Agents listed copies of Roger Malcom’s bond and warrant for FBI headquarters. No identifiable image of those papers emerged in the reviewed release. The July 26 radio account dates the circulation of a recognition story and differs from Harrison’s later sequence.
 

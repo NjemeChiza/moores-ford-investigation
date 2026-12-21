@@ -1,5 +1,11 @@
 # Research history
 
+**21 December 2026 · Reassessment through B464**
+
+* [B386–B464](STUDIES-2026-12-21-C.md) distinguish direct observation from repeated reports, correct firearm index readings and test the time available for travel. B463 places the sheriff’s reported scene visit most plausibly on Friday morning, qualifying L427, J980 and B155.
+* [The reassessment](REASSESSMENT.md) weighs advance notice, the crossing, competing alibis, laboratory findings and witness protection. No individual identification of a killer or organizer is established.
+* [The coverage register](data/review-B464.tsv) separates citations and review depth, including the last 162 principal gaps. Research paused for review. Earlier releases and entry IDs remain available.
+
 **21 December 2026 · The bond, the first reports and the Fulton records**
 
 * Added [B285–B334](STUDIES-2026-12-21.md), [B335–B385](STUDIES-2026-12-21-B.md) and their [study table](data/studies-2026-12-21.tsv). The earlier casebook, study IDs and public supplements retain their original text.

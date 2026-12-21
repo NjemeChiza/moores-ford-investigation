@@ -1,8 +1,10 @@
 # What has already been checked
 
-**Active historical investigation.** Review the relevant row before spending time on the same search. The last column identifies evidence that could materially change the result. A new spelling, independent source or reproducible error is always worth considering.
+**Review complete through B464.** Review the relevant row before spending time on the same search. The last column identifies evidence that could materially change the result. A new spelling, independent source or reproducible error is always worth considering.
 
-**Latest studies** · [B285–B334](STUDIES-2026-12-21.md) and [B335–B385](STUDIES-2026-12-21-B.md) cover the Customs search, testimony, release documents, early news and the Fulton trial. [Filter the table](data/studies-2026-12-21.tsv) or [check the page count](CHECKS.md#page-coverage-through-b385).
+**Latest studies** · [B386–B464](STUDIES-2026-12-21-C.md) cover road access, source attribution, revised alibis and pressure on witnesses. [Reassessment](REASSESSMENT.md) · [Filterable table](data/studies-2026-12-21-c.tsv) · [Review counts](CHECKS.md#page-review-through-b464)
+
+**Earlier studies** · [B285–B334](STUDIES-2026-12-21.md) and [B335–B385](STUDIES-2026-12-21-B.md) cover the Customs search, testimony, release documents, early news and the Fulton trial. [Filter the table](data/studies-2026-12-21.tsv) or [check the page count](CHECKS.md#page-coverage-through-b385).
 
 **Earlier studies** · [B221–B284](STUDIES-2026-12-20-B.md) and [filterable table](data/studies-2026-12-20-b.tsv) include the August 31 correction (B271), the station evidence (B273), the reconstructed clock (B277 and B282) and two possible bank landmarks (B284).
 
@@ -139,6 +141,26 @@ In the December 18 edition, study IDs identify pages in [the casebook](Casebook.
 | **B46** · Was there a fourth inquest finding? | A 1946 report names Mae with the other three. A later set contains only three manuscript copies. The gap concerns the copy, not the existence of the finding. | Mae’s original or a fourth copy, reverse sides, attachments or the clerk’s entry. |
 | **B47** · Where might the 1982 appeal be filed? | A contemporary newspaper describes a March 17 appeal and March 30 covering letter. The outer letter reportedly omitted the county name. There is a sender-based search route. | The signed appeal, enclosure or routing record in the Reagan Library files. |
 | **B48** · Did Dan Young refer witnesses? | The 1946 and 1947 files document referrals. A later report of eighteen names and a 1968 Jackson interview still lacks contemporaneous notes. | Young’s original list with transmission history or dated interview records. |
+
+## Page review through B464
+
+The [register](data/review-B464.tsv) contains one row per PDF position. Use the public PDF links in the [file directory](data/coverage-2026-12-21.tsv) and count from one. Filter to accessible rows before adding citations. Some citations span withholding notices.
+
+| Measure | Positions |
+| --- | ---: |
+| All positions in 58 PDFs | 9,907 |
+| Withheld in full | 1,470 |
+| Accessible | 8,437 |
+| Cited through B385 | 3,378 |
+| Cited through B464 | 3,804 |
+| Any screening logged | 6,630 |
+| Visual review | 3,775 |
+| Substantive examination | 2,475 |
+| No screening logged | 1,807 |
+
+In `review_flags`, N means no screening logged, Q computational screening, V visual screening, S substantive examination, D comparison with an identified counterpart, A administrative or low relevance, U needs better reproduction and H fully withheld. Flags can overlap. Earlier citations can predate the register. Counting copies measures work done, not independent corroboration.
+
+Exclude rows marked `-` in `final_162` for the last group. All 162 received visual checks. Of these, 118 received substantive examination, including 20 with some administrative material. The other 44 were administrative or low relevance only. Fifteen received counterpart comparisons and 81 remain uncited. Only 62 also belonged to the earlier group of 162 isolated gaps. All 492 original principal gaps outside the closing sections received visual checks, including 388 with substantive review.
 
 ## Page coverage through B385
 

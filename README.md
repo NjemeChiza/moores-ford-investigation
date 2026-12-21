@@ -1,6 +1,6 @@
 # Moore’s Ford, Georgia · July 25, 1946
 
-**Active independent historical investigation** · Research update of 21 December 2026 · **Unsolved**
+**Independent historical investigation · Paused for review** · Research update of 21 December 2026 · **Unsolved**
 
 George W. Dorsey, Mae Murray Dorsey, Dorothy Dorsey Malcom and Roger Malcom were murdered by a white mob near the Apalachee River between Walton and Oconee counties. George and Dorothy were siblings. Their families had spent days seeking Roger’s release from the Walton County jail. No one was prosecuted for the four murders.
 
@@ -12,7 +12,13 @@ This is a public research record with AI-assisted analysis. It is separate from 
 
 **The [January 1953 trial](TRIAL.md)** took place. Contemporary reporting confirms the proceedings mentioned in a later FBI review. Whether the defendant made the predicted disclosure about Moore’s Ford remains unknown.
 
-**21 December 2026 · 101 new studies**
+## Reassessment through B464
+
+[Read the reassessment](REASSESSMENT.md) for the sequence of events, evidence of preparation, revised alibis and limits on identification. The last 162 gaps in the principal files have been examined. The investigation remains unsolved.
+
+[79 additional studies](STUDIES-2026-12-21-C.md) · [Study table with sources](data/studies-2026-12-21-c.tsv) · [Page review register](data/review-B464.tsv)
+
+**21 December 2026 · Earlier update of 101 studies**
 
 * [B285–B334 · Dates, witnesses and records](STUDIES-2026-12-21.md) examine the disputed month on a fertilizer receipt, the October memorandum, the interview recording and the truck accounts.
 * [B335–B385 · The ice plant, bond and first reports](STUDIES-2026-12-21-B.md) trace Roger’s paperwork to the FBI enclosure list, compare a July 26 broadcast with the driver’s account and identify where a Fulton court reporter’s records might survive.
@@ -61,7 +67,7 @@ Use quotes around phrases. Default output is limited to five entries. The casebo
 
 ## Coverage
 
-The [latest page count](CHECKS.md#page-coverage-through-b385) identifies 3,378 accessible PDF pages with structured citations out of 8,437 (40.04%). A citation marks a reference to a page. It cannot measure how much of that page was read.
+The [B464 review](CHECKS.md#page-review-through-b464) records 3,804 cited positions among 8,437 accessible PDF pages. Of the accessible pages, 3,775 received visual checks and 2,475 received substantive review. A citation marks a reference to a page. It cannot measure how much of that page was read.
 
 The [Review Board’s case inventory](<https://www.coldcaserecords.gov/content/cases/1946-07-25-moores-ford-bridge-lynching/>) is a partial release. We checked 58 PDFs containing 9,907 pages and a separate recording. The December 18 offline casebook and its search index include 2,135 finding notes, 1,286 movement entries, 76 indexed vehicle entries, 221 physical evidence entries, 94 release records, 62 recording intervals and text from 88 studies. These overlap. Vehicle entries include duplicates. Many movements are reported or disputed. Searches cannot recover withheld records.
 
