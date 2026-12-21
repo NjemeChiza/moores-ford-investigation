@@ -2,6 +2,8 @@
 
 **Active investigation · 18 December 2026** · [Overview](README.md) · [Research checks](CHECKS.md) · [Open questions](OPEN.md)
 
+**21 December** · [The receipt study](STUDIES-2026-12-21.md) compares the July date in a worker’s statement with the January date in the agents’ description of a receipt. [The ice plant study](STUDIES-2026-12-21-B.md) distinguishes a report of conversation from evidence of what was said. Agents listed copies of Roger Malcom’s bond and warrant for FBI headquarters. No identifiable image of those papers emerged in the reviewed release. The July 26 radio account dates the circulation of a recognition story and differs from Harrison’s later sequence.
+
 **20 December · Second update** · [The first trip to the jail and the evidence for Thursday](STUDIES-2026-12-20-B.md) compares a witness’s corrected date with the later summary. The first jail visit and the afternoon release require separate timelines. The reconstructed readings cannot establish who was at the station at a particular minute.
 
 **20 December · First update** · The [December 20 findings](STUDIES-2026-12-20.md) trace the Broad Street sighting, the bridge visibility test, a gap in the report outline and accounts of warnings in Monroe.

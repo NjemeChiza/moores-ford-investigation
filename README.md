@@ -1,6 +1,6 @@
 # Moore’s Ford, Georgia · July 25, 1946
 
-**Active independent historical investigation** · Research update of 20 December 2026 · **Unsolved**
+**Active independent historical investigation** · Research update of 21 December 2026 · **Unsolved**
 
 George W. Dorsey, Mae Murray Dorsey, Dorothy Dorsey Malcom and Roger Malcom were murdered by a white mob near the Apalachee River between Walton and Oconee counties. George and Dorothy were siblings. Their families had spent days seeking Roger’s release from the Walton County jail. No one was prosecuted for the four murders.
 
@@ -10,9 +10,15 @@ George W. Dorsey, Mae Murray Dorsey, Dorothy Dorsey Malcom and Roger Malcom were
 
 This is a public research record with AI-assisted analysis. It is separate from the government investigation. A name can denote a witness, victim, relative, official or person investigated. Treat each allegation as a claim by its stated source. Nothing in this edition establishes who committed or organized the murders.
 
-**New documentary finding.** The [January 1953 trial](TRIAL.md) mentioned in a later FBI review took place. Contemporary reporting helps correct the record search. Whether the defendant made the predicted disclosure about Moore’s Ford is still unknown.
+**The [January 1953 trial](TRIAL.md)** took place. Contemporary reporting confirms the proceedings mentioned in a later FBI review. Whether the defendant made the predicted disclosure about Moore’s Ford remains unknown.
 
-**20 December 2026 · Second update** · [Read the latest findings](STUDIES-2026-12-20-B.md) or [download the study table](data/studies-2026-12-20-b.tsv). B221–B284 trace a witness’s change of date, test the nine-minute trip to the jail and compare two July photographs with the county jail. The earlier visit and Roger’s release were separate events.
+**21 December 2026 · 101 new studies**
+
+* [B285–B334 · Dates, witnesses and records](STUDIES-2026-12-21.md) examine the disputed month on a fertilizer receipt, the October memorandum, the interview recording and the truck accounts.
+* [B335–B385 · The ice plant, bond and first reports](STUDIES-2026-12-21-B.md) trace Roger’s paperwork to the FBI enclosure list, compare a July 26 broadcast with the driver’s account and identify where a Fulton court reporter’s records might survive.
+* [Download the study table](data/studies-2026-12-21.tsv) or [check coverage by PDF](data/coverage-2026-12-21.tsv).
+
+**20 December 2026 · Second update** · [Read B221–B284](STUDIES-2026-12-20-B.md) or [download the study table](data/studies-2026-12-20-b.tsv). B221–B284 trace a witness’s change of date, test the nine-minute trip to the jail and compare two July photographs with the county jail. The earlier visit and Roger’s release were separate events.
 
 **20 December 2026 · First update** · [Read B161–B220](STUDIES-2026-12-20.md) or [download the study table](data/studies-2026-12-20.tsv). These 60 studies (B161–B220) examine the last errands in Monroe, what could be seen from the bridge, gaps in the surviving files and the origins of reported warnings.
 
@@ -51,9 +57,11 @@ python3 search.py --specimen Q18
 python3 search.py --id F155 --links
 ```
 
-Use quotes around phrases. Default output is limited to five entries. The casebook works offline except when a reader chooses an external link. The JSONL files contain the same research notes in smaller parts. Search the December 19 and 20 supplements separately in the browser or in their TSV tables. Loading both copies adds no evidence.
+Use quotes around phrases. Default output is limited to five entries. The casebook works offline except when a reader chooses an external link. The JSONL files contain the same research notes in smaller parts. Search the December 19–21 supplements separately in the browser or in their TSV tables. Loading both copies adds no evidence.
 
 ## Coverage
+
+The [latest page count](CHECKS.md#page-coverage-through-b385) identifies 3,378 accessible PDF pages with structured citations out of 8,437 (40.04%). A citation marks a reference to a page. It cannot measure how much of that page was read.
 
 The [Review Board’s case inventory](<https://www.coldcaserecords.gov/content/cases/1946-07-25-moores-ford-bridge-lynching/>) is a partial release. We checked 58 PDFs containing 9,907 pages and a separate recording. The December 18 offline casebook and its search index include 2,135 finding notes, 1,286 movement entries, 76 indexed vehicle entries, 221 physical evidence entries, 94 release records, 62 recording intervals and text from 88 studies. These overlap. Vehicle entries include duplicates. Many movements are reported or disputed. Searches cannot recover withheld records.
 

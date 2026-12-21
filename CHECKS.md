@@ -2,7 +2,9 @@
 
 **Active historical investigation.** Review the relevant row before spending time on the same search. The last column identifies evidence that could materially change the result. A new spelling, independent source or reproducible error is always worth considering.
 
-**Latest studies** · [B221–B284](STUDIES-2026-12-20-B.md) and [filterable table](data/studies-2026-12-20-b.tsv) include the August 31 correction (B271), the station evidence (B273), the reconstructed clock (B277 and B282) and two possible bank landmarks (B284).
+**Latest studies** · [B285–B334](STUDIES-2026-12-21.md) and [B335–B385](STUDIES-2026-12-21-B.md) cover the Customs search, testimony, release documents, early news and the Fulton trial. [Filter the table](data/studies-2026-12-21.tsv) or [check the page count](CHECKS.md#page-coverage-through-b385).
+
+**Earlier studies** · [B221–B284](STUDIES-2026-12-20-B.md) and [filterable table](data/studies-2026-12-20-b.tsv) include the August 31 correction (B271), the station evidence (B273), the reconstructed clock (B277 and B282) and two possible bank landmarks (B284).
 
 **Earlier studies** · [December 20 findings](STUDIES-2026-12-20.md) and [filterable table](data/studies-2026-12-20.tsv) cover B161–B220. Each entry gives a finding, a way to test it and selected public source links.
 
@@ -137,3 +139,25 @@ In the December 18 edition, study IDs identify pages in [the casebook](Casebook.
 | **B46** · Was there a fourth inquest finding? | A 1946 report names Mae with the other three. A later set contains only three manuscript copies. The gap concerns the copy, not the existence of the finding. | Mae’s original or a fourth copy, reverse sides, attachments or the clerk’s entry. |
 | **B47** · Where might the 1982 appeal be filed? | A contemporary newspaper describes a March 17 appeal and March 30 covering letter. The outer letter reportedly omitted the county name. There is a sender-based search route. | The signed appeal, enclosure or routing record in the Reagan Library files. |
 | **B48** · Did Dan Young refer witnesses? | The 1946 and 1947 files document referrals. A later report of eighteen names and a 1968 Jackson interview still lacks contemporaneous notes. | Young’s original list with transmission history or dated interview records. |
+
+## Page coverage through B385
+
+The [coverage table](data/coverage-2026-12-21.tsv) gives one row per federal PDF. **3,378 of 8,437 accessible page positions (40.04%)** have at least one structured research citation. This count measures indexing. A cited page can contain unexamined passages, and a researcher may have inspected an uncited page. Searches, rendered images and duplicate copies cannot by themselves establish a complete reading.
+
+| Group | Accessible | Cited | Uncited |
+| --- | ---: | ---: | ---: |
+| Enclosures (E) | 3,993 | 2,499 | 1,494 |
+| Correspondence (C followed by a number) | 3,598 | 264 | 3,334 |
+| Other federal and court files | 846 | 615 | 231 |
+| **Total** | **8,437** | **3,378** | **5,059** |
+
+The 58 PDFs contain 9,907 positions. The calculation excludes 1,470 full withholding notices and includes the 26 partially marked pages, the envelope at E22:1, covers, indexes and copies. B326 accounts for the 26 full notices outside E16–E29, a different set from the 26 partial marks. The separate interview video and external collections fall outside this page count.
+
+### Reproduce the count
+
+1. Use the file code and the one-based PDF viewer page in [the archive inventory](data/archive.json). In the table, `full_pages`, `partial_pages` and `added_pages` use space-separated numbers or inclusive ranges. A dash by itself means an empty set.
+2. Start with the distinct file and page keys in the [original index](data/pages.tsv). Of its 2,742 positions, two are full notices. The remaining 2,740 are counted in `cited_original`.
+3. Add the 638 distinct accessible pages in `added_pages` that the original index lacked. These come from the full structured study index through B385. The public study summaries give selected links, so counting links in the summaries will produce a different result.
+4. For each file, subtract `full_notices` from `pdf_pages` to get `accessible`. Add `cited_original` and `added_citations` to get `cited_total`. Each added page counts once regardless of how many entries cite it. Divide the combined cited total by the combined accessible total.
+
+The earlier B168 figures describe a fixed comparison through B167. Use this later table for the release-wide count. To check an individual page, append `#page=` and its viewer number to the PDF URL. Some browsers require entering the viewer number by hand.

@@ -1,5 +1,12 @@
 # Research history
 
+**21 December 2026 · The bond, the first reports and the Fulton records**
+
+* Added [B285–B334](STUDIES-2026-12-21.md), [B335–B385](STUDIES-2026-12-21-B.md) and their [study table](data/studies-2026-12-21.tsv). The earlier casebook, study IDs and public supplements retain their original text.
+* B287 extends F051 across a page break. B317 revisits the receipt date in B141. B321 corrects a four-day gap in the B259 index search. B362 withdraws the inferred day conflict in L951 and corrects the date in J509 to Friday, July 26.
+* B326 updates B168’s treatment of full notices outside the fourteen enclosure files. The [coverage table](data/coverage-2026-12-21.tsv) includes the added page ranges used in the [calculation](CHECKS.md#page-coverage-through-b385).
+* B357–B359 and B368 trace the ice plant observations and the destination of the bond and warrant copies. B366–B367 compare the broadcast and wire accounts. B382–B385 identify the monthly reporter returns as a way to search for the 1953 proceedings. The predicted disclosure remains unverified.
+
 **20 December 2026 · The first jail trip and the date of a family visit**
 
 * The [second update](STUDIES-2026-12-20-B.md) and [study table](data/studies-2026-12-20-b.tsv) add 64 studies, B221–B284. The original casebook and earlier supplements remain unchanged.
