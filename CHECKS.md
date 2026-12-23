@@ -1,8 +1,10 @@
 # What has already been checked
 
-**Review complete through B464.** Review the relevant row before spending time on the same search. The last column identifies evidence that could materially change the result. A new spelling, independent source or reproducible error is always worth considering.
+**Research paused at B567.** [Read the 23 December update](UPDATE-B567.md) for the latest findings and [compare coverage by PDF](data/coverage-B567.tsv). The detailed study tables here run through B464.
 
-**Latest studies** · [B386–B464](STUDIES-2026-12-21-C.md) cover road access, source attribution, revised alibis and pressure on witnesses. [Reassessment](REASSESSMENT.md) · [Filterable table](data/studies-2026-12-21-c.tsv) · [Review counts](CHECKS.md#page-review-through-b464)
+Review the relevant row before spending time on the same search. The last column identifies evidence that could materially change the result. A new spelling, independent source or reproducible error is always worth considering.
+
+**Reassessment studies** · [B386–B464](STUDIES-2026-12-21-C.md) cover road access, source attribution, revised alibis and pressure on witnesses. [Reassessment](REASSESSMENT.md) · [Filterable table](data/studies-2026-12-21-c.tsv) · [Review counts](CHECKS.md#page-review-through-b464)
 
 **Earlier studies** · [B285–B334](STUDIES-2026-12-21.md) and [B335–B385](STUDIES-2026-12-21-B.md) cover the Customs search, testimony, release documents, early news and the Fulton trial. [Filter the table](data/studies-2026-12-21.tsv) or [check the page count](CHECKS.md#page-coverage-through-b385).
 

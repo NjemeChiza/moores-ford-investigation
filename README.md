@@ -1,6 +1,6 @@
 # Moore’s Ford, Georgia · July 25, 1946
 
-**Independent historical investigation · Paused for review** · Research update of 21 December 2026 · **Unsolved**
+**Independent historical investigation · Paused for review** · Research update of 23 December 2026 · **Unsolved**
 
 George W. Dorsey, Mae Murray Dorsey, Dorothy Dorsey Malcom and Roger Malcom were murdered by a white mob near the Apalachee River between Walton and Oconee counties. George and Dorothy were siblings. Their families had spent days seeking Roger’s release from the Walton County jail. No one was prosecuted for the four murders.
 
@@ -11,6 +11,12 @@ George W. Dorsey, Mae Murray Dorsey, Dorothy Dorsey Malcom and Roger Malcom were
 This is a public research record with AI-assisted analysis. It is separate from the government investigation. A name can denote a witness, victim, relative, official or person investigated. Treat each allegation as a claim by its stated source. Nothing in this edition establishes who committed or organized the murders.
 
 **The [January 1953 trial](TRIAL.md)** took place. Contemporary reporting confirms the proceedings mentioned in a later FBI review. Whether the defendant made the predicted disclosure about Moore’s Ford remains unknown.
+
+## Research update through B567
+
+[Read the 23 December update](UPDATE-B567.md) · [Compare coverage by PDF](data/coverage-B567.tsv)
+
+An office record helps date a trip to Monroe. Whether a witness saw a particular car that same evening is less certain. The update also examines work records, an apparent conflict about shotgun ownership and what a later witness could see at the crossing. Research is paused after 103 further studies.
 
 ## Reassessment through B464
 
@@ -66,6 +72,8 @@ python3 search.py --id F155 --links
 Use quotes around phrases. Default output is limited to five entries. The casebook works offline except when a reader chooses an external link. The JSONL files contain the same research notes in smaller parts. Search the December 19–21 supplements separately in the browser or in their TSV tables. Loading both copies adds no evidence.
 
 ## Coverage
+
+At [B567](UPDATE-B567.md#coverage-and-limits), 4,015 of 8,437 accessible federal PDF pages have citations, 5,891 have had visual checks and 3,755 have received substantive review. These categories overlap. Another 555 accessible pages remain unscreened.
 
 The [B464 review](CHECKS.md#page-review-through-b464) records 3,804 cited positions among 8,437 accessible PDF pages. Of the accessible pages, 3,775 received visual checks and 2,475 received substantive review. A citation marks a reference to a page. It cannot measure how much of that page was read.
 

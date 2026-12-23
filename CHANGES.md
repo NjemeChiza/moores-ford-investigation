@@ -1,5 +1,10 @@
 # Research history
 
+**23 December 2026 · Research paused at B567 and RV02233**
+
+* [The update](UPDATE-B567.md) covers the 15 studies since B552 and selected findings from B465–B552. B566 qualifies the timing of the car sighting in J1231. B562 and B564 check the alibi synopsis and firearm index against individual interviews.
+* [Coverage by PDF](data/coverage-B567.tsv) compares B464, B552 and B567. The 103 studies since the reassessment added 280 observations and 716 review events. The earlier register, reassessment and casebook remain available in their original editions.
+
 **21 December 2026 · Reassessment through B464**
 
 * [B386–B464](STUDIES-2026-12-21-C.md) distinguish direct observation from repeated reports, correct firearm index readings and test the time available for travel. B463 places the sheriff’s reported scene visit most plausibly on Friday morning, qualifying L427, J980 and B155.
