@@ -1,6 +1,6 @@
 # What has already been checked
 
-**Research paused at B567.** [Read the 23 December update](UPDATE-B567.md) for the latest findings and [compare coverage by PDF](data/coverage-B567.tsv). The detailed study tables here run through B464.
+**Research through B666 and RV02809.** [Read the 24 December update](UPDATE-B666.md), [compare coverage by PDF](data/coverage-B666.tsv) or [review the previous findings](UPDATE-B567.md). The detailed study tables here run through B464.
 
 Review the relevant row before spending time on the same search. The last column identifies evidence that could materially change the result. A new spelling, independent source or reproducible error is always worth considering.
 

@@ -2,6 +2,8 @@
 
 **[Reassessment through B464](REASSESSMENT.md) · 21 December 2026** · [Overview](README.md) · [Research checks](CHECKS.md) · [Open questions](OPEN.md)
 
+**24 December** · [The update through B666](UPDATE-B666.md) compares accounts of a break in the gunfire, checks the NAACP’s claim about six names and narrows the attribution of a withdrawn account of jail visits.
+
 **23 December** · [The update through B567](UPDATE-B567.md) revisits the date of a reported road sighting (J1231), the limits of the alibi interviews and an ownership error in a firearm index.
 
 **21 December** · [The receipt study](STUDIES-2026-12-21.md) compares the July date in a worker’s statement with the January date in the agents’ description of a receipt. [The ice plant study](STUDIES-2026-12-21-B.md) distinguishes a report of conversation from evidence of what was said. Agents listed copies of Roger Malcom’s bond and warrant for FBI headquarters. No identifiable image of those papers emerged in the reviewed release. The July 26 radio account dates the circulation of a recognition story and differs from Harrison’s later sequence.

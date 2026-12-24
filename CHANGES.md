@@ -1,5 +1,10 @@
 # Research history
 
+**24 December 2026 · Research through B666 and RV02809**
+
+* [Selected findings from B568–B666](UPDATE-B666.md) compare shooting intervals, competing explanations for an abandoned plan and reports about the release. B629 narrows the attribution in K016 and L1783. B607, B611 and B633 trace the public six-name claim and the evidence for transmission.
+* [Coverage by PDF](data/coverage-B666.tsv) adds B597 and B666. The 99 studies since B567 added 251 observations and 576 review events. All accessible federal pages have an initial screen. The earlier public editions remain available.
+
 **23 December 2026 · Research paused at B567 and RV02233**
 
 * [The update](UPDATE-B567.md) covers the 15 studies since B552 and selected findings from B465–B552. B566 qualifies the timing of the car sighting in J1231. B562 and B564 check the alibi synopsis and firearm index against individual interviews.
