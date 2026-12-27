@@ -1,5 +1,10 @@
 # Research history
 
+**27 December 2026 · Paused at B853 and RV03729**
+
+* [Selected findings from B825–B853](UPDATE-B853.md) check the destination of an afternoon call, the strength of work alibis, the handling of threats and the limits of a firearm comparison. The route by which the attackers learned of the journey remains unresolved.
+* The 29 studies added 51 observations and 43 review events. [Coverage by PDF](data/coverage-B853.tsv) retains the earlier counts and adds 11 positions with substantive review and 16 with citations.
+
 **27 December 2026 · Research through B824 and RV03686**
 
 * [Selected findings from B667–B824](UPDATE-B824.md) qualify the federal account of Roger’s possible prior acquaintance with Harrison, compare two Dillard statements, and test reports of advance knowledge and pressure on witnesses. B823 dates a disputed allegation in B530 back to August.

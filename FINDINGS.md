@@ -2,6 +2,8 @@
 
 **[Reassessment through B464](REASSESSMENT.md) · 21 December 2026** · [Overview](README.md) · [Research checks](CHECKS.md) · [Open questions](OPEN.md)
 
+**27 December · Paused at B853** · [The latest update](UPDATE-B853.md) compares the number called with a warehouse listing, checks which worker had a documented shift, weighs the porch alibi and separates a reported workplace threat from a letter preserved in the federal file. No verified warning to the attackers emerges.
+
 **27 December** · [The update through B824](UPDATE-B824.md) compares a witness’s account of a visit to Harrison’s house with the federal summary, checks the alleged recipient’s denial of a warning and tests how much a six o’clock return would matter.
 
 **24 December** · [The update through B666](UPDATE-B666.md) compares accounts of a break in the gunfire, checks the NAACP’s claim about six names and narrows the attribution of a withdrawn account of jail visits.
