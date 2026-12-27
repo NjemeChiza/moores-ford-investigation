@@ -2,6 +2,8 @@
 
 **[Reassessment through B464](REASSESSMENT.md) · 21 December 2026** · [Overview](README.md) · [Research checks](CHECKS.md) · [Open questions](OPEN.md)
 
+**27 December** · [The update through B824](UPDATE-B824.md) compares a witness’s account of a visit to Harrison’s house with the federal summary, checks the alleged recipient’s denial of a warning and tests how much a six o’clock return would matter.
+
 **24 December** · [The update through B666](UPDATE-B666.md) compares accounts of a break in the gunfire, checks the NAACP’s claim about six names and narrows the attribution of a withdrawn account of jail visits.
 
 **23 December** · [The update through B567](UPDATE-B567.md) revisits the date of a reported road sighting (J1231), the limits of the alibi interviews and an ownership error in a firearm index.

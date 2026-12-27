@@ -1,5 +1,10 @@
 # Research history
 
+**27 December 2026 · Research through B824 and RV03686**
+
+* [Selected findings from B667–B824](UPDATE-B824.md) qualify the federal account of Roger’s possible prior acquaintance with Harrison, compare two Dillard statements, and test reports of advance knowledge and pressure on witnesses. B823 dates a disputed allegation in B530 back to August.
+* [Coverage by PDF](data/coverage-B824.tsv) adds B824. The 158 studies since B666 added 424 observations and 877 review events. All 8,437 accessible federal pages have now had a visual check.
+
 **24 December 2026 · Research through B666 and RV02809**
 
 * [Selected findings from B568–B666](UPDATE-B666.md) compare shooting intervals, competing explanations for an abandoned plan and reports about the release. B629 narrows the attribution in K016 and L1783. B607, B611 and B633 trace the public six-name claim and the evidence for transmission.
