@@ -1,5 +1,11 @@
 # Research history
 
+**29 December 2026 · Research through B1069 and RV04927**
+
+* [One word changes the mill alibi](UPDATE-B1069.md) compares the September interview with both copies of the November summary. B1054 revises RC085 and J1571. B1059–B1060 test a local return route and the time required for a trip via the ford.
+* B1026 qualifies the direction in TR031. B1036 extends the Friday correction to J510. B1044–B1045 distinguish a handwritten inference from the printed account. B1063 corrects D86 and D87 with a partial reply from Miami. B1069 examines what the 1953 verdict story actually attributes to Densmore.
+* The 66 studies since B1003 added 217 observations and 309 federal review events. [Coverage by PDF](data/coverage-B1069.tsv) adds 52 positions with substantive review and 78 with citations.
+
 **29 December 2026 · Research through B1003 and RV04618**
 
 * [A warning to the sheriff’s office](UPDATE-B1003.md) distinguishes a reported warning in mid-July from news of the route on July 25. B961 tests the 1:52 collect call. B974 and B999 compare accounts of the café and garage stops. B994 tests the hours covered by a visiting insurance agent.
