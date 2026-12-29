@@ -1,6 +1,6 @@
 # Moore’s Ford, Georgia · July 25, 1946
 
-**Independent historical investigation** · Research update of 27 December 2026 · **Unsolved**
+**Independent historical investigation** · Research update of 29 December 2026 · **Unsolved**
 
 George W. Dorsey, Mae Murray Dorsey, Dorothy Dorsey Malcom and Roger Malcom were murdered by a white mob near the Apalachee River between Walton and Oconee counties. George and Dorothy were siblings. Their families had spent days seeking Roger’s release from the Walton County jail. No one was prosecuted for the four murders.
 
@@ -12,11 +12,23 @@ This is a public research record with AI-assisted analysis. It is separate from 
 
 **The [January 1953 trial](TRIAL.md)** took place. Contemporary reporting confirms the proceedings mentioned in a later FBI review. Whether the defendant made the predicted disclosure about Moore’s Ford remains unknown.
 
-## Research paused at B853
+## Research through B1003
+
+[A warning to the sheriff’s office](UPDATE-B1003.md) · [Compare coverage by PDF](data/coverage-B1003.tsv)
+
+Monroe’s police chief said he passed on a warning more than a week before the killings. Who received it? This update also examines a collect call from Atlanta, two stops in Monroe, an insurance agent’s evidence for an alibi and a reported effort to discourage a witness from speaking.
+
+### 28 December · Through B940
+
+[Who heard the time, and who could identify the cars?](UPDATE-B940.md) · [Compare coverage by PDF](data/coverage-B940.tsv)
+
+Major Jones reported two plans for five o’clock. Who else heard them? The new review also traces a disputed offer to identify two cars, checks reports of pressure on witnesses and restores evidence favorable to a man whose whereabouts were questioned.
+
+### 27 December · Pause at B853
 
 [Read the update through B853](UPDATE-B853.md) · [Compare coverage by PDF](data/coverage-B853.tsv)
 
-The number called at 3:25 p.m. matches a cotton warehouse listing. What does that establish about the conversation? The latest studies also test two work alibis, distinguish a reported threat from a documented one and check a discrepancy in a firearm record.
+The number called at 3:25 p.m. matches a cotton warehouse listing. What does that establish about the conversation? The B853 studies also test two work alibis, distinguish a reported threat from a documented one and check a discrepancy in a firearm record.
 
 ### 27 December · Through B824
 
@@ -91,7 +103,7 @@ Use quotes around phrases. Default output is limited to five entries. The casebo
 
 ## Coverage
 
-At [B853](UPDATE-B853.md#coverage-and-limits), all 8,437 accessible federal PDF pages have received a visual check. Of these, 4,740 have received substantive review and 4,380 have citations. These categories overlap. A visual check can concern a single passage on a page.
+At [B1003](UPDATE-B1003.md#coverage-and-limits), all 8,437 accessible federal PDF pages have received a visual check. Of these, 4,837 have received substantive review and 4,534 have citations. These categories overlap. A visual check can concern a single passage on a page.
 
 The [B464 review](CHECKS.md#page-review-through-b464) records 3,804 cited positions among 8,437 accessible PDF pages. Of the accessible pages, 3,775 received visual checks and 2,475 received substantive review. A citation marks a reference to a page. It cannot measure how much of that page was read.
 

@@ -1,5 +1,17 @@
 # Research history
 
+**29 December 2026 · Research through B1003 and RV04618**
+
+* [A warning to the sheriff’s office](UPDATE-B1003.md) distinguishes a reported warning in mid-July from news of the route on July 25. B961 tests the 1:52 collect call. B974 and B999 compare accounts of the café and garage stops. B994 tests the hours covered by a visiting insurance agent.
+* B942 distinguishes two accounts of pressure from the same witness. B1002 corrects a hospital reference from printed page 87 to 47 and restores a qualification to the recorded denial. B1003 compares conflicting dates for attempts to interview Roger’s grandmother.
+* [Coverage by PDF](data/coverage-B1003.tsv) adds 54 positions with substantive examination and 96 with citations since B940. This release includes both the B940 and B1003 updates, covering 150 studies since B853.
+
+**28 December 2026 · Research through B940 and RV04234**
+
+* [Selected findings from B854–B940](UPDATE-B940.md) distinguish an expected meeting time from a departure, trace a disputed offer to identify two cars and compare reports of threats with denials and later statements.
+* B855 corrects the surname in K046. B895 restores favorable evidence missing from the shorter account in L753. B934 limits the warning described in L2317. B938 revises the timing in J528 and B939 qualifies L796 with a second interview.
+* The 87 studies added 256 observations and 505 federal review events. [Coverage by PDF](data/coverage-B940.tsv) adds 43 positions with substantive review and 58 with citations.
+
 **27 December 2026 · Paused at B853 and RV03729**
 
 * [Selected findings from B825–B853](UPDATE-B853.md) check the destination of an afternoon call, the strength of work alibis, the handling of threats and the limits of a firearm comparison. The route by which the attackers learned of the journey remains unresolved.
