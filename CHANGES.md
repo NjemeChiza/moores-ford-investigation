@@ -1,5 +1,10 @@
 # Research history
 
+**30 December 2026 · Research through B1171 and RV05363**
+
+* [Who was told to keep quiet?](UPDATE-B1171.md) examines the December courthouse incident, the proposed Fairplay identification, the return journey, possible earlier listeners and two disputed alibis. B1122 corrects C30 and qualifies J1677. B1168 qualifies L1725.
+* [Research reports](REPORTS-B1171.md) cover interval 11 and part of interval 12. The [58-file table](data/coverage-B1171.tsv) adds 58 positions with substantive review and 80 with citations.
+
 **29 December 2026 · Research through B1069 and RV04927**
 
 * [One word changes the mill alibi](UPDATE-B1069.md) compares the September interview with both copies of the November summary. B1054 revises RC085 and J1571. B1059–B1060 test a local return route and the time required for a trip via the ford.

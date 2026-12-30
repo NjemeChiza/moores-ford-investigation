@@ -12,7 +12,13 @@ This is a public research record with AI-assisted analysis. It is separate from 
 
 **The [January 1953 trial](TRIAL.md)** took place. Contemporary reporting confirms the proceedings mentioned in a later FBI review. Whether the defendant made the predicted disclosure about Moore’s Ford remains unknown.
 
-## Research through B1069
+## Research through B1171
+
+[Who was told to keep quiet?](UPDATE-B1171.md) · [Research reports](REPORTS-B1171.md) · [Coverage by PDF](data/coverage-B1171.tsv)
+
+A reporter described a bailiff urging witnesses to avoid the press. The update examines the limits of that account, separates two Fairplay reports and tests whether a return home near six could exclude presence at the crossing.
+
+### 29 December · Through B1069
 
 [One word changes the mill alibi](UPDATE-B1069.md) · [Compare coverage by PDF](data/coverage-B1069.tsv)
 
@@ -109,7 +115,7 @@ Use quotes around phrases. Default output is limited to five entries. The casebo
 
 ## Coverage
 
-At [B1069](UPDATE-B1069.md#coverage-and-limits), all 8,437 accessible federal PDF pages have received a visual check. Of these, 4,889 have received substantive review and 4,612 have citations. These categories overlap. A visual check can concern a single passage on a page.
+At [B1171](UPDATE-B1171.md#coverage-and-limits), all 8,437 accessible federal PDF pages have received a visual check. Of these, 4,947 have received substantive review and 4,692 have citations. These categories overlap. A visual check can concern a single passage on a page.
 
 The [B464 review](CHECKS.md#page-review-through-b464) records 3,804 cited positions among 8,437 accessible PDF pages. Of the accessible pages, 3,775 received visual checks and 2,475 received substantive review. A citation marks a reference to a page. It cannot measure how much of that page was read.
 
