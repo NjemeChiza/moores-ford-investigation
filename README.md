@@ -1,6 +1,6 @@
 # Moore’s Ford, Georgia · July 25, 1946
 
-**Independent historical investigation** · Research update of 29 December 2026 · **Unsolved**
+**Independent historical investigation** · Research update of 30 December 2026 · **Unsolved**
 
 George W. Dorsey, Mae Murray Dorsey, Dorothy Dorsey Malcom and Roger Malcom were murdered by a white mob near the Apalachee River between Walton and Oconee counties. George and Dorothy were siblings. Their families had spent days seeking Roger’s release from the Walton County jail. No one was prosecuted for the four murders.
 
@@ -12,7 +12,13 @@ This is a public research record with AI-assisted analysis. It is separate from 
 
 **The [January 1953 trial](TRIAL.md)** took place. Contemporary reporting confirms the proceedings mentioned in a later FBI review. Whether the defendant made the predicted disclosure about Moore’s Ford remains unknown.
 
-## Research through B1171
+## Research through B1306
+
+[Who could have known about the release?](UPDATE-B1306.md) · [Research reports](REPORTS-B1306.md) · [Coverage by PDF](data/coverage-B1306.tsv)
+
+Two visitors described different questions about the release on the night of the murders. The update traces the claim of a three-hour warning, tests the timing of Harrison’s errands and compares “got him” with “shot him” in the records of a prisoner’s account.
+
+### 30 December · Through B1171
 
 [Who was told to keep quiet?](UPDATE-B1171.md) · [Research reports](REPORTS-B1171.md) · [Coverage by PDF](data/coverage-B1171.tsv)
 
@@ -115,7 +121,7 @@ Use quotes around phrases. Default output is limited to five entries. The casebo
 
 ## Coverage
 
-At [B1171](UPDATE-B1171.md#coverage-and-limits), all 8,437 accessible federal PDF pages have received a visual check. Of these, 4,947 have received substantive review and 4,692 have citations. These categories overlap. A visual check can concern a single passage on a page.
+At [B1306](UPDATE-B1306.md#coverage-and-limits), all 8,437 accessible federal PDF pages have received a visual check. Of these, 5,049 have received substantive review and 4,854 have citations. These categories overlap. A visual check can concern a single passage on a page.
 
 The [B464 review](CHECKS.md#page-review-through-b464) records 3,804 cited positions among 8,437 accessible PDF pages. Of the accessible pages, 3,775 received visual checks and 2,475 received substantive review. A citation marks a reference to a page. It cannot measure how much of that page was read.
 

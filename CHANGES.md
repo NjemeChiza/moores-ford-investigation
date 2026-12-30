@@ -1,5 +1,10 @@
 # Research history
 
+**30 December 2026 · Research through B1306 and RV05830**
+
+* [Who could have known about the release?](UPDATE-B1306.md) separates the two yard accounts, traces the three-hour claim and compares the conflicting accounts of the deputy’s words. B1294 qualifies RC077 and TR024. B1306 withdraws the medical purpose attributed to a trip in J407, L1404, L1406 and B39-29.
+* [Research reports](REPORTS-B1306.md) complete interval 12 and cover interval 13 through B1306. Since B1171 the [58-file table](data/coverage-B1306.tsv) adds 102 pages with substantive review and 162 with citations.
+
 **30 December 2026 · Research through B1171 and RV05363**
 
 * [Who was told to keep quiet?](UPDATE-B1171.md) examines the December courthouse incident, the proposed Fairplay identification, the return journey, possible earlier listeners and two disputed alibis. B1122 corrects C30 and qualifies J1677. B1168 qualifies L1725.
