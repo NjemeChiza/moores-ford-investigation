@@ -1,5 +1,10 @@
 # Research history
 
+**30 December 2026 · Research through B1355 and RV06019**
+
+* [When did Joe Palmer tell his brother?](UPDATE-B1355.md) corrects K079, distinguishes the Palmer brothers’ return from a later sighting and qualifies L281 on who first passed along the news. The update also tests alleged witness pressure against testimony in two courts and an identification against a late shift in Athens.
+* [Research report](REPORTS-B1355.md) completes interval 13 and covers interval 14 through B1355. Since B1306 the [58-file register](data/coverage-B1355.tsv) adds 17 pages with substantive review and 37 with citations.
+
 **30 December 2026 · Research through B1306 and RV05830**
 
 * [Who could have known about the release?](UPDATE-B1306.md) separates the two yard accounts, traces the three-hour claim and compares the conflicting accounts of the deputy’s words. B1294 qualifies RC077 and TR024. B1306 withdraws the medical purpose attributed to a trip in J407, L1404, L1406 and B39-29.

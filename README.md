@@ -12,7 +12,13 @@ This is a public research record with AI-assisted analysis. It is separate from 
 
 **The [January 1953 trial](TRIAL.md)** took place. Contemporary reporting confirms the proceedings mentioned in a later FBI review. Whether the defendant made the predicted disclosure about Moore’s Ford remains unknown.
 
-## Research through B1306
+## Research through B1355
+
+[When did Joe Palmer tell his brother?](UPDATE-B1355.md) · [Research report](REPORTS-B1355.md) · [Coverage by PDF](data/coverage-B1355.tsv)
+
+Robert Palmer said Joe told him Harrison had passed the station. The account names a listener but leaves the time of that conversation open. This update corrects K079, tests the timing of the sighting and examines a reported effort to discourage witnesses from appearing in court.
+
+### 30 December · Through B1306
 
 [Who could have known about the release?](UPDATE-B1306.md) · [Research reports](REPORTS-B1306.md) · [Coverage by PDF](data/coverage-B1306.tsv)
 
@@ -121,7 +127,7 @@ Use quotes around phrases. Default output is limited to five entries. The casebo
 
 ## Coverage
 
-At [B1306](UPDATE-B1306.md#coverage-and-limits), all 8,437 accessible federal PDF pages have received a visual check. Of these, 5,049 have received substantive review and 4,854 have citations. These categories overlap. A visual check can concern a single passage on a page.
+At [B1355](UPDATE-B1355.md#coverage-and-limits), all 8,437 accessible federal PDF pages have received a visual check. Of these, 5,066 have received substantive review and 4,891 have citations. These categories overlap. A visual check can concern a single passage on a page.
 
 The [B464 review](CHECKS.md#page-review-through-b464) records 3,804 cited positions among 8,437 accessible PDF pages. Of the accessible pages, 3,775 received visual checks and 2,475 received substantive review. A citation marks a reference to a page. It cannot measure how much of that page was read.
 

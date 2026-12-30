@@ -6,6 +6,8 @@ The strongest evidence of information circulating outside the sheriff’s office
 
 Compare [E12:100](<https://catalog.archives.gov/medialz/electronic-records/rg-612/684097587/144-19M-14_ENC_Serial_12_NARA_Redacted.pdf#page=100>) · [E12:101](<https://catalog.archives.gov/medialz/electronic-records/rg-612/684097587/144-19M-14_ENC_Serial_12_NARA_Redacted.pdf#page=101>) · [E14m:38](<https://catalog.archives.gov/medialz/electronic-records/rg-612/684097587/144-19M-14_ENC_Serial_14_Misc._NARA_Redacted.pdf#page=38>) · [C18:126](<https://catalog.archives.gov/medialz/electronic-records/rg-612/684097587/144-19M-14_COR_Section_18_NARA_Redacted.pdf#page=126>) and K037–038. The October 3 federal jurisdiction argument treated the office as the only logical source under a condition. Access to a planned meeting time and transmission to the people who intercepted the car are different questions.
 
+**Correction to K079 · 30 December 2026.** The original contact table overlooked a named listener. [Robert Palmer’s statement](https://catalog.archives.gov/medialz/electronic-records/rg-612/684097587/144-19M-14_ENC_Serial_13_NARA_Released.pdf#page=248) says Joe later told him he had seen Harrison pass the station. Robert did not see the car pass himself. The statement gives no time for that conversation relative to the murders. No timely warning to the attackers is established. See [B1327 and B1334](UPDATE-B1355.md#what-robert-palmer-heard) for the timing and corrected references.
+
 ## What the main records can establish
 
 | Question | Finding | Start with | What would change it |
